@@ -454,9 +454,9 @@ get_url('https://www.marca.com');
 check_net('params', 'status_code', 'event_id=gdGFrfg');
 }}}
 
-===== Advanced functions =====
+==== Advanced functions ====
 
-====== - print (parameter1(string)) ======
+===== - print (parameter1(string)) =====
 Basic print function
 # parameter 1 -> something to print
 
@@ -471,7 +471,7 @@ print('Hello ' + a + b);
 $> Hello 10 times
 }}}
 
-====== - random (parameter1(integer), parameter2(integer)) ======
+===== - random (parameter1(integer), parameter2(integer)) =====
 This function returns one random integer number between two limits.
 # parameter 1 -> initial limit random number
 # parameter 2 -> final limit random number
@@ -484,7 +484,7 @@ num = random(0, 10);
 print(num);   # 6
 }}}
 
-====== - get_timestamp ([parameter1(string)]) ======
+===== - get_timestamp ([parameter1(string)]) =====
 This function returns actual system timestamp. 
 
 Without parameters, it returns complete timestamp as: year-month-day hour:minute:second
@@ -513,7 +513,7 @@ ts2 = get_timestamp('%H:%M:%S');
 print(ts2); # -> 10:15:16
 }}}
 
-====== - timestamp_diff (parameter1(string), parameter2(string)) ======
+===== - timestamp_diff (parameter1(string), parameter2(string)) =====
 This function returns the difference by subtracting two dates. Both dates must be like: %Y-%m-%d %H:%M:%S to be subtracted.
 # parameter 1 -> date 1 (string)
 # parameter 2 -> date 2 (string)
@@ -527,7 +527,7 @@ d2 = get_timestamp();
 dif = timestamp_diff(d2, d1);
 }}}
 
-====== - open (parameter1(string), parameter2(string)) ======
+===== - open (parameter1(string), parameter2(string)) =====
 This function open a file to use it in your script. 
 # parameter 1 -> file path
 # parameter 2 -> mode
@@ -541,7 +541,7 @@ This function open a file to use it in your script.
 url_list = open('/path/navigation_bot/test/url_list.txt', 'r');
 }}}
 
-====== - write (parameter1(file), parameter2(string)) ======
+===== - write (parameter1(file), parameter2(string)) =====
 This function allows the user to write into a file. We need first to open the file in 'w' or 'a' mode. Writing '\n' write next in a new line.
 # parameter 1 -> file variable
 # parameter 2 -> value to write
@@ -553,7 +553,7 @@ file = open('/home/{user}/tmp/test.txt, 'w');
 write(file, 'unidad' + '\n' + 'editorial');
 }}}
 
-====== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), [parameter4(string)]) ======
+===== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), [parameter4(string)]) =====
 This function allows the user to write a table from a web into a csv format. Additionally, you can add some columns to the left of the table.
 # parameter 1 -> table (web element)
 # parameter 2 -> file (.csv where you will write)
@@ -570,7 +570,7 @@ table = get_element('table_xpath');
 write_table_as_csv(table, file, '|', 'col1|col2|');
 }}}
 
-====== - close (parameter1(file)) ======
+===== - close (parameter1(file)) =====
 This function close one file previously opened. Designed to close the file before reopen it in other mode.
 # parameter 1 -> file variable
 
@@ -587,7 +587,7 @@ close(write_list); # Close before reopen
 url_list = open('/path/navigation_bot/test/test.txt', 'r');
 }}}
 
-====== - get_local_storage (parameter1(string)) ======
+===== - get_local_storage (parameter1(string)) =====
 This functions allows the user to get a value from a local storage variable. This function only works with the current site you are in the browser.
 # parameter 1 -> local storage variable name
 
@@ -597,7 +597,7 @@ This functions allows the user to get a value from a local storage variable. Thi
 set_local_storage('kxunidad_kuid', 'foobar');
 }}}
 
-====== - set_local_storage (parameter1(string), parameter2(string | integer)) ======
+===== - set_local_storage (parameter1(string), parameter2(string | integer)) =====
 This function allows the user to set a value into a local storage variable. This function only works with the current site you are in the browser.
 # parameter 1 -> local storage variable name
 # parameter 2 -> value
@@ -608,7 +608,7 @@ This function allows the user to set a value into a local storage variable. This
 set_local_storage('kxunidad_kuid', 'foobar');
 }}}
 
-====== - get_cookie (parameter1(string)) ======
+===== - get_cookie (parameter1(string)) =====
 This functions allows the user to get a value from a cookie. This function only works with the current site you are in the browser.
 # parameter 1 -> cookie name
 
@@ -618,7 +618,7 @@ This functions allows the user to get a value from a cookie. This function only 
 cookie = get_cookie('UID');
 }}}
 
-====== - set_cookie (parameter1(string), parameter2(string | integer)) ======
+===== - set_cookie (parameter1(string), parameter2(string | integer)) =====
 This function allows the user to set a value into a cookie. This function only works with the current site you are in the browser.
 # parameter 1 -> cookie name
 # parameter 2 -> value
@@ -629,7 +629,7 @@ This function allows the user to set a value into a cookie. This function only w
 set_cookie('UID', '1F318543a18146a8bbfcggg1496217762');
 }}}
 
-====== - get_element (parameter1(string)) ======
+===== - get_element (parameter1(string)) =====
 This function returns a web element object from the web page.
 # parameter 1 -> web element xpath
 
@@ -639,7 +639,7 @@ This function returns a web element object from the web page.
 table = get_element('table_xpath');
 }}}
 
-====== - children_num (parameter1(webelement)) ======
+===== - children_num (parameter1(webelement)) =====
 This function returns the number of children of a web element.
 # parameter 1 -> web element
 
@@ -651,7 +651,7 @@ selector = get_element('selector_xpath');
 options = children_num(selector);
 }}}
 
-====== - page_load_time () ======
+===== - page_load_time () =====
 This functions returns the time it takes the page to load in seconds.
 {{{
 # Page load time function
@@ -662,7 +662,7 @@ get_url('https://www.elmundo.es');
 time = page_load_time();
 }}}
 
-====== - scroll_to_bottom () ======
+===== - scroll_to_bottom () =====
 This function scrolls to the bottom of the web page.
 {{{
 # Scroll to bottom function
@@ -672,7 +672,7 @@ get_url('https://www.elmundo.es');
 scroll_to_bottom();
 }}}
 
-====== - scroll_to_top () ======
+===== - scroll_to_top () =====
 This function scrolls to the top of the web page.
 {{{
 # Scroll to top function
@@ -682,7 +682,7 @@ get_url('https://www.elmundo.es');
 scroll_to_top();
 }}}
 
-====== - execute_js (parameter1(string)) ======
+===== - execute_js (parameter1(string)) =====
 This function allows the user to execute javascript into the browser, getting or setting anything. Also you can interact with the web like buttons, iframes, etc)
 # parameter 1 -> command to execute
 
@@ -694,7 +694,7 @@ kuid = execute_js('return localStorage.getItem("kxunidad_kuid")');
 execute_js('localStorage.setItem("kxunidad_kuid", "LkzdFed")');
 }}}
 
-====== - get_html (parameter1(string), parameter2(string)) ======
+===== - get_html (parameter1(string), parameter2(string)) =====
 This function save the html from the current web page.
 # parameter 1 -> html file name (file will be saved as .html format)
 # parameter 2 -> path where user can save the html
@@ -708,7 +708,7 @@ get_html('google', '/path/nb_html');
 # -> saved on /path/nb_html/google.html
 }}}
 
-====== - get_element_html (parameter1(string)) ======
+===== - get_element_html (parameter1(string)) =====
 This function returns the html code of a web element
 # parameter 1 -> web element xpath
 
@@ -718,7 +718,7 @@ This function returns the html code of a web element
 html = get_element_html('element_xpath');
 }}}
 
-====== - screenshot (parameter1(string), parameter2(string)) ======
+===== - screenshot (parameter1(string), parameter2(string)) =====
 This function save a screenshot of the browser on its current state. This is useful to track in a visual way each step of the script.
 # parameter 1 -> path where user can save the screenshot
 # parameter 2 -> screenshot file name (file will be saved as .png format)
@@ -730,9 +730,9 @@ screenshot('/path/', 'UE');
 # -> /path/UE.png
 }}}
 
-===== Data types functions =====
+==== Data types functions ====
 
-====== - int (parameter1(float | string)) ======
+===== - int (parameter1(float | string)) =====
 Cast to integer type.
 # parameter 1 -> value | variable to cast
 
@@ -746,7 +746,7 @@ b = '15';
 b = int(b);
 }}}
 
-====== - float (parameter1(integer | string)) ======
+===== - float (parameter1(integer | string)) =====
 Casto to float type.
 # parameter 1 -> value | variable to cast
 
@@ -760,7 +760,7 @@ b = '15.0';
 b = float(b);
 }}}
 
-====== - str (parameter1(integer | float)) ======
+===== - str (parameter1(integer | float)) =====
 Cast to string type.
 # parameter 1 -> value | variable to cast
 
@@ -774,7 +774,7 @@ b = 15.0;
 b = str(b);
 }}}
 
-====== - sub_str (parameter1(string), parameter2(integer), [parameter3(integer)]) ======
+===== - sub_str (parameter1(string), parameter2(integer), [parameter3(integer)]) =====
 This function returns substring from bigger string. It allows reverse substring.
 # parameter 1 -> string to substring
 # parameter 2 -> initial character
@@ -795,7 +795,7 @@ d = sub_str(a, -9);
 print(d); # -> Editorial
 }}}
 
-====== - len (parameter1(string)) ======
+===== - len (parameter1(string)) =====
 This function returns the lenght of a compatible data type.
 # parameter 1 -> value | variable
 
@@ -808,7 +808,7 @@ l = len(a);
 print(l); # -> 16
 }}}
 
-====== - find (parameter1(string), parameter2(string)) ======
+===== - find (parameter1(string), parameter2(string)) =====
 This function returns the position where the substring is found. If don't exists, it returns -1.
 # parameter 1 -> string where you want search
 # parameter 2 -> string you want to find
@@ -825,9 +825,9 @@ f = find(a, 'Editorial'); # -> 7
 f = find(a, 'foobar'); # -> -1
 }}}
 
-==== Flow control sentences ====
+=== Flow control sentences ===
 * '''for (start(integer), end(integer), mode){ #sentences }'''
-** <u>Available modes:</u>
+** Available modes:
 **# +      -> increase one position per iteration
 **# ++    -> increase two positions per iteration
 **# -       -> decrease one position per iteration
