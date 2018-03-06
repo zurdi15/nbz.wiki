@@ -702,9 +702,9 @@ This function save the html from the current web page.
 {{{
 # Get html function
 
-get_url('www.google.es');
+get_url('https://www.google.es');
 
-get_html('google', '/path/nb_html');
+get_html('/path/nb_html', 'google');
 # -> saved on /path/nb_html/google.html
 }}}
 
@@ -727,7 +727,7 @@ This function save a screenshot of the browser on its current state. This is use
 # Screenshot function
 
 screenshot('/path/', 'UE');
-# -> /path/UE.png
+# -> saved on /path/UE.png
 }}}
 
 ==== Data types functions ====
