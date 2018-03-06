@@ -826,7 +826,7 @@ f = find(a, 'foobar'); # -> -1
 }}}
 
 === Flow control sentences ===
-* '''for (start(integer), end(integer), mode){ #sentences }'''
+* **for (start(integer), end(integer), mode){ #sentences }**
 ** Available modes:
 **# +      -> increase one position per iteration
 **# ++    -> increase two positions per iteration
@@ -842,7 +842,7 @@ for(i, 10, +){
         click(button_xpath);
 }
 }}}
-* '''for (ID(string) in ID(file)) { #sentences }'''
+* **for (ID(string) in ID(file)) { #sentences }**
 ** This for is like a foreach loop. It iterates for all lines in a text file. Only allows files to iterate for the moment. It is mandatory to declare the variable you will use in the foreach before it.
 
 {{{
@@ -856,7 +856,7 @@ for (url in url_list){
         get_url(url);
 }
 }}}
-* '''if (condition){ #sentences } [elif{ #sentences ]* [ else{ #sentences } ]*'''
+* **if (condition){ #sentences } [elif{ #sentences ] [ else{ #sentences } ]**
 
 {{{
 # If statement
@@ -875,7 +875,7 @@ else{
         click(button_xpath_2);
 }
 }}}
-* '''while (condition){ #sentences }'''
+* **while (condition){ #sentences }**
 
 {{{
 # While loop
