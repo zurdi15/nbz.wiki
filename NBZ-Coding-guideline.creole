@@ -886,10 +886,3 @@ while(i < 3){
        print('prueba ' + i);
 }
 }}}
-
-=== Miscellaneous ===
-==== Get xpath element ====
-All of our web browser interactions are throught xpath to locale elements. Find those xpath is simple. In this example we are going to get the xpath of salary field:
-# Right click on element and click on "Inspeccionar".[[Archivo:Get xpath 1.PNG|none|frame|500x500px]]
-# Right click on html element and select "Copy XPath".[[Archivo:Get xpath 2.PNG|none|frame]]
-# Now it is copied to clipboard.
