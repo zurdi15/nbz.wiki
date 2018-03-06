@@ -12,6 +12,7 @@ It also describes how to launch the bot.
 ** **cx**:   compile and execute only
 * **-d**:   enable debug mode; it is disabled by default
 
+
 {{{
 $> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
 }}}
@@ -147,6 +148,7 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 
 'MeeGo - Nokia N9'      
 
+
 {{{
 # Setting up the browser
 
@@ -170,6 +172,7 @@ Variables can be declared with direct value or using expressions.
 ** Boolean
 ** File
 ** WebElement
+
 
 {{{
 # Declaring variables
@@ -215,6 +218,7 @@ Precedence is not implemented. Use parentheses to feature it.
 *** and
 *** or
 
+
 {{{
 # Autoconvert integer to string when concatenate both types
 
@@ -233,6 +237,7 @@ concat = num1 + string2;      # concat = 10 times
 ===== User functions =====
 The user can define his own functions with the following sintax:
 
+
 {{{
 # User function definition
 
@@ -242,6 +247,7 @@ def my_function(){
 }}}
 
 Calling them it is simply as this:
+
 
 {{{
 # User function call
@@ -262,6 +268,7 @@ This function init the web browser
 # parameter 1 -> browser engine
 # parameter 2 -> user-agent
 
+
 {{{
 # Browser function
 
@@ -271,6 +278,7 @@ browser('chrome', 'Opera on Mac');
 ====== - get_url (parameter1(string)) ======
 Browser load the url
 # parameter -> target url
+
 
 {{{
 # Url function
@@ -287,6 +295,7 @@ Fill the element (usually a field) with given parameters. Also, NB provides you 
 #** ESC
 #** TAB
 #** RETURN
+
 {{{
 # Fill function
 
@@ -299,6 +308,7 @@ fill(field_xpath, 'foo', 'bar', 'ENTER');
 ====== - clear (parameter1(string)) ======
 This function clear the text field.
 *# parameter 1 -> element xpath
+
 {{{
 # Clear function
 
@@ -310,6 +320,7 @@ clear(field_xpath);
 ====== - click (parameter1(string)) ======
 This function clicks any element of the web page.
 *# parameter 1 -> element xpath
+
 {{{
 # Click function
 
@@ -322,6 +333,7 @@ click(button_xpath);
 This function allow the user to select an option from a selector.
 *# parameter 1 -> selector xpath
 *# parameter 2 -> option xpath
+
 {{{
 # Select function
 
@@ -334,6 +346,7 @@ select(selector_xpath, option_xpath );
 ====== - wait (parameter1(integer)) ======
 This function allows the user to wait X seconds before resuming the script.
 # parameter 1 -> seconds
+
 {{{
 # Wait function
 
@@ -341,21 +354,24 @@ wait(10);
 }}}
 
 ====== - back () ======
-This function allows the user to go back in the navigation history{{{
+This function allows the user to go back in the navigation history
+{{{
 # Back function
 
 back();
 }}}
 
 ====== - forward () ======
-This function allows the user to go forward in the navigation history{{{
+This function allows the user to go forward in the navigation history
+{{{
 # Forward function
 
 forward();
 }}}
 
 ====== - refresh () ======
-This function allows the user to refresh the web page{{{
+This function allows the user to refresh the web page
+{{{
 # Refresh function
 
 refresh();
@@ -364,6 +380,7 @@ refresh();
 ====== - get_text (parameter1(string)) ======
 This function get the visible text from a web page element.
 # parameter 1 -> element xpath
+
 {{{
 # Get text function
 
@@ -371,7 +388,8 @@ table_text = get_text('//*[@id="classific"]');
 }}}
 
 ====== - current_url () ======
-This functions returns current browser url{{{
+This functions returns current browser url
+{{{
 # Current url function
 
 browser('chrome', 'Opera on Mac);
@@ -396,7 +414,8 @@ This function allows the user to check if a network request has been made correc
 ## status_code -> request status code
 ## timestamp -> request timestamp
 # parameter 3 to parameter N-1 -> list of parameters or keyword in a single request*
-'''*NOTE''': keyword mode only allows one keyword{{{
+'''*NOTE''': keyword mode only allows one keyword
+{{{
 # Check_net function
 
 req_ok = check_net('params', 'request_ok', 'event_id=JHfdG');
@@ -408,7 +427,8 @@ req_timestamp = check_net('params', 'timestamp', 'event_id=JHfdG');
 ====== - export_net_report (parameter1(string)) ======
 This function enables to save a complete net report of the bot script session on a .csv.
 # parameter 1 -> name to store the report.
-It will be stored at '''/home/{user}/dmp/tmp/net_reports/{script_name}/complete_net_log_{parameter1}.csv'''{{{
+It will be stored at '''/home/{user}/dmp/tmp/net_reports/{script_name}/complete_net_log_{parameter1}.csv'''
+{{{
 # Export net report function
 
 browser('chrome', 'Chrome on Windows');
@@ -417,7 +437,8 @@ export_net_report('test'); # stored at /home/{user}/dmp/tmp/net_reports/{script_
 }}}
 
 ====== - reset_har () ======
-This function reset the HAR log (http request log to check petitions with check_net()){{{
+This function reset the HAR log (http request log to check petitions with check_net())
+{{{
 # Reset HAR function
 
 browser('chrome', 'Chrome on Ubuntu');
@@ -438,6 +459,7 @@ check_net('params', 'status_code', 'event_id=gdGFrfg');
 ====== - print (parameter1(string)) ======
 Basic print function
 # parameter 1 -> something to print
+
 {{{
 # Print function
 
@@ -453,6 +475,7 @@ $> Hello 10 times
 This function returns one random integer number between two limits.
 # parameter 1 -> initial limit random number
 # parameter 2 -> final limit random number
+
 {{{
 # Random function
 
@@ -476,6 +499,7 @@ With parameters, you can configure the output like:
 * etc...
 Also you can construct your string parameter with other characters.
 # parameter 1 -> configuration string [optional]
+
 {{{
 # Get timestamp function
 
@@ -493,6 +517,7 @@ print(ts2); # -> 10:15:16
 This function returns the difference by subtracting two dates. Both dates must be like: %Y-%m-%d %H:%M:%S to be subtracted.
 # parameter 1 -> date 1 (string)
 # parameter 2 -> date 2 (string)
+
 {{{
 # Timestamp diff function
 
@@ -509,6 +534,7 @@ This function open a file to use it in your script.
 #* 'r' -> read mode
 #* 'w' -> write mode (remove previous content of the file)
 #* 'a' -> append mode (write just at the end of the file, keeping previous content)
+
 {{{
 # Open function
 
@@ -519,6 +545,7 @@ url_list = open('/home/{user}/dmp/DEUtil/utlNavigationBot/test/url_list.txt', 'r
 This function allows the user to write into a file. We need first to open the file in 'w' or 'a' mode. Writing '\n' write next in a new line.
 # parameter 1 -> file variable
 # parameter 2 -> value to write
+
 {{{
 # Write function
 
@@ -532,6 +559,7 @@ This function allows the user to write a table from a web into a csv format. Add
 # parameter 2 -> file (.csv where you will write)
 # parameter 3 -> csv delimiter
 # parameter 4 -> columns to add [optional]
+
 {{{
 # Write table as csv function
 
@@ -545,6 +573,7 @@ write_table_as_csv(table, file, '|', 'col1|col2|');
 ====== - close (parameter1(file)) ======
 This function close one file previously opened. Designed to close the file before reopen it in other mode.
 # parameter 1 -> file variable
+
 {{{
 # Close function
 
@@ -561,6 +590,7 @@ url_list = open('/home/{user}/dmp/DEUtil/utlNavigationBot/test/test.txt', 'r');
 ====== - get_local_storage (parameter1(string)) ======
 This functions allows the user to get a value from a local storage variable. This function only works with the current site you are in the browser.
 # parameter 1 -> local storage variable name
+
 {{{
 # Set_local_storage function
 
@@ -571,6 +601,7 @@ set_local_storage('kxunidad_kuid', 'foobar');
 This function allows the user to set a value into a local storage variable. This function only works with the current site you are in the browser.
 # parameter 1 -> local storage variable name
 # parameter 2 -> value
+
 {{{
 # Set_local_storage function
 
@@ -580,6 +611,7 @@ set_local_storage('kxunidad_kuid', 'foobar');
 ====== - get_cookie (parameter1(string)) ======
 This functions allows the user to get a value from a cookie. This function only works with the current site you are in the browser.
 # parameter 1 -> cookie name
+
 {{{
 # Get cookie function
 
@@ -590,6 +622,7 @@ cookie = get_cookie('UID');
 This function allows the user to set a value into a cookie. This function only works with the current site you are in the browser.
 # parameter 1 -> cookie name
 # parameter 2 -> value
+
 {{{
 # Set cookie function
 
@@ -599,6 +632,7 @@ set_cookie('UID', '1F318543a18146a8bbfcggg1496217762');
 ====== - get_element (parameter1(string)) ======
 This function returns a web element object from the web page.
 # parameter 1 -> web element xpath
+
 {{{
 # Get element function
 
@@ -608,6 +642,7 @@ table = get_element('table_xpath');
 ====== - children_num (parameter1(webelement)) ======
 This function returns the number of children of a web element.
 # parameter 1 -> web element
+
 {{{
 # Children num function
 
@@ -617,7 +652,8 @@ options = children_num(selector);
 }}}
 
 ====== - page_load_time () ======
-This functions returns the time it takes the page to load in seconds.{{{
+This functions returns the time it takes the page to load in seconds.
+{{{
 # Page load time function
 
 browser('Chrome on Windows');
@@ -627,7 +663,8 @@ time = page_load_time();
 }}}
 
 ====== - scroll_to_bottom () ======
-This function scrolls to the bottom of the web page.{{{
+This function scrolls to the bottom of the web page.
+{{{
 # Scroll to bottom function
 
 get_url('https://www.elmundo.es');
@@ -636,7 +673,8 @@ scroll_to_bottom();
 }}}
 
 ====== - scroll_to_top () ======
-This function scrolls to the top of the web page.{{{
+This function scrolls to the top of the web page.
+{{{
 # Scroll to top function
 
 get_url('https://www.elmundo.es');
@@ -647,6 +685,7 @@ scroll_to_top();
 ====== - execute_js (parameter1(string)) ======
 This function allows the user to execute javascript into the browser, getting or setting anything. Also you can interact with the web like buttons, iframes, etc)
 # parameter 1 -> command to execute
+
 {{{
 # Execute javascript function
 
@@ -659,6 +698,7 @@ execute_js('localStorage.setItem("kxunidad_kuid", "LkzdFed")');
 This function save the html from the current web page.
 # parameter 1 -> html file name (file will be saved as .html format)
 # parameter 2 -> path where user can save the html
+
 {{{
 # Get html function
 
@@ -671,6 +711,7 @@ get_html('google', '/home/{user}/dmp/tmp/nb_html');
 ====== - get_element_html (parameter1(string)) ======
 This function returns the html code of a web element
 # parameter 1 -> web element xpath
+
 {{{
 # Get element html
 
@@ -681,6 +722,7 @@ html = get_element_html('element_xpath');
 This function save a screenshot of the browser on its current state. This is useful to track in a visual way each step of the script.
 # parameter 1 -> path where user can save the screenshot
 # parameter 2 -> screenshot file name (file will be saved as .png format)
+
 {{{
 # Screenshot function
 
@@ -693,6 +735,7 @@ screenshot('/home/{user}/dmp/tmp/', 'UE');
 ====== - int (parameter1(float | string)) ======
 Cast to integer type.
 # parameter 1 -> value | variable to cast
+
 {{{
 # Int casting
 
@@ -706,6 +749,7 @@ b = int(b);
 ====== - float (parameter1(integer | string)) ======
 Casto to float type.
 # parameter 1 -> value | variable to cast
+
 {{{
 # Float casting
 
@@ -719,6 +763,7 @@ b = float(b);
 ====== - str (parameter1(integer | float)) ======
 Cast to string type.
 # parameter 1 -> value | variable to cast
+
 {{{
 # String casting
 
@@ -734,6 +779,7 @@ This function returns substring from bigger string. It allows reverse substring.
 # parameter 1 -> string to substring
 # parameter 2 -> initial character
 # parameter 3 -> final character (optional). If you don't define last character, it will fo to the last one.
+
 {{{
 # Sub string function
 
@@ -752,6 +798,7 @@ print(d); # -> Editorial
 ====== - len (parameter1(string)) ======
 This function returns the lenght of a compatible data type.
 # parameter 1 -> value | variable
+
 {{{
 # Len function
 
@@ -765,6 +812,7 @@ print(l); # -> 16
 This function returns the position where the substring is found. If don't exists, it returns -1.
 # parameter 1 -> string where you want search
 # parameter 2 -> string you want to find
+
 {{{
 # Find function
 
@@ -784,6 +832,7 @@ f = find(a, 'foobar'); # -> -1
 **# ++    -> increase two positions per iteration
 **# -       -> decrease one position per iteration
 **# --      -> decrease two positions per iteration
+
 {{{
 # For loop
 
@@ -795,6 +844,7 @@ for(i, 10, +){
 }}}
 * '''for (ID(string) in ID(file)) { #sentences }'''
 ** This for is like a foreach loop. It iterates for all lines in a text file. Only allows files to iterate for the moment. It is mandatory to declare the variable you will use in the foreach before it.
+
 {{{
 # Foreach loop
 
@@ -807,6 +857,7 @@ for (url in url_list){
 }
 }}}
 * '''if (condition){ #sentences } [elif{ #sentences ]* [ else{ #sentences } ]*'''
+
 {{{
 # If statement
 
@@ -825,6 +876,7 @@ else{
 }
 }}}
 * '''while (condition){ #sentences }'''
+
 {{{
 # While loop
 
@@ -841,4 +893,3 @@ All of our web browser interactions are throught xpath to locale elements. Find 
 # Right click on element and click on "Inspeccionar".[[Archivo:Get xpath 1.PNG|none|frame|500x500px]]
 # Right click on html element and select "Copy XPath".[[Archivo:Get xpath 2.PNG|none|frame]]
 # Now it is copied to clipboard.
-
