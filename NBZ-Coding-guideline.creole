@@ -3,18 +3,19 @@ This article details the syntax, methodology and good practices recommended to c
 It also describes how to launch the bot.
 
 == Launching ==
-* The launcher is placed on /home/{user}/dmp/DEUtils/utlNavigationBot/scripts/'''utlNavigationBotLauncher.sh''' 
-* It takes two parameters:
-# - Instructions -> The script file.
-# - Mode -> It has three different modes:
-## C : Compile only. This mode is just for compiling the script, but no executing.
-## X : Execute only. This mode is just for executing object code file when script is already compiled.
-## CX : Compile and execute.
-'''*Note''': For users, this always will be CX (the other ones are usually for developers).<syntaxhighlight>
-# /home/{user}/dmp/DEUtils/utlNavigationBot/scripts/
+* The launcher is the **navigation_bot_launcher.sh** file 
+* It has few options:
+* **-s**:   set the .nbz script
+* **-m**:   set the compilation/execution mode; cx is set by default
+** **c**:   compile only
+** **x**:   execute only
+** **cx**:   compile and execute only
+* **-d**:   enable debug mode; it is disabled by default
 
-$> ./utlNavigationBotLauncher.sh instructions/my_script.nbz cx
-</syntaxhighlight>
+{{{
+$> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
+}}}
+
 * Scripts must have .nbz extension.
 
 == Scripting ==
@@ -27,7 +28,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 * Firefox -> 'firefox'
 
 ==== User-agents ====
-* '''Chrome'''
+* **Chrome**
+
 'Chrome on Android Mobile' 
 
 'Chrome on Android Tablet'  
@@ -41,7 +43,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 'Chrome on iPhone'
 
 'Chrome on iPad' 
-* '''Firefox'''
+* **Firefox**
+
 'Firefox on Android Mobile'  
 
 'Firefox on Android Tablet'    
@@ -56,7 +59,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 
 'Firefox on iPad'                
 
-* '''Internet Explorer'''
+* **Internet Explorer**
+
 'Internet Explorer 11'   
 
 'Internet Explorer 10'    
@@ -69,7 +73,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 
 'Internet Explorer 6'  
 
-* '''Edge'''
+* **Edge**
+
 'Edge 12'       
 
 'Edge 13'        
@@ -79,12 +84,14 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 'Edge - Mobile'          
 
 'Edge - XBox'     
-* '''Opera'''
+* **Opera**
+
 'Opera on Mac'       
 
 'Opera on Windows'      
 
-* '''Safari'''
+* **Safari**
+
 'Safari on Mac'           
 
 'Safari on Windows'       
@@ -92,7 +99,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 'Safari on iPad'             
 
 'Safari on iPhone'         
-* '''Spiders/Bots'''
+* **Spiders/Bots**
+
 'BingBot (Bing spider)'      
 
 'Googlebot (Google spider)'     
@@ -103,7 +111,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 
 'Slurp! (Yahoo spider)'   
 
-* '''Android'''
+* **Android**
+
 'Nexus 7 (Tablet)'          
 
 'Samsung Galaxy Tab (Tablet)'      
@@ -113,33 +122,39 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 'Android (4.0.2) Galaxy Nexus'     
 
 'Android (2.3)'     
-* '''iOS'''
+* **iOS**
+
 'iPad'          
 
 'iPhone'           
 
 'iPod'              
-* '''Windows phone'''
+* **Windows phone**
+
 'Windows Phone 7'   
 
 'Windows Phone 7.5'   
 
 'Windows Phone 8'    
-* '''Blackberry'''
+* **Blackberry**
+
 'BlackBerry - BB10'        
 
 'BlackBerry - Playbook 2.1'        
 
 'BlackBerry - 9900'            
-* '''Others'''
-'MeeGo - Nokia N9'       <syntaxhighlight>
+* **Others**
+
+'MeeGo - Nokia N9'      
+
+{{{
 # Setting up the browser
 
 engine = 'chrome'
 user_agent = 'Firefox on Windows'
 
 browser(engine, user_agent);
-</syntaxhighlight>
+}}}
 
 === Language features ===
 
@@ -148,14 +163,15 @@ All sentences must end with semicolon " ; ".
 
 ==== Variables ====
 Variables can be declared with direct value or using expressions.
-* <u>Data types</u>:
+* Data types:
 ** Integer
 ** Float
 ** String (with single quotes)
 ** Boolean
 ** File
 ** WebElement
-<syntaxhighlight>
+
+{{{
 # Declaring variables
 
 int_var = 15;
@@ -177,8 +193,9 @@ boolean_var_2 = int_var == int_var_2;
 url_list = open('/home/{user}/dmp/DEUtil/utlNavigationBot/test/url_list.txt', 'r');
 
 table = get_element('table_xpath');
-</syntaxhighlight>
-* <u>Expressions operators</u>:
+}}}
+
+* Expressions operators:
 Precedence is not implemented. Use parentheses to feature it.
 ** Arithmetic:
 *** +    -> add / concatenate
@@ -197,7 +214,8 @@ Precedence is not implemented. Use parentheses to feature it.
 *** not
 *** and
 *** or
-<syntaxhighlight>
+
+{{{
 # Autoconvert integer to string when concatenate both types
 
 num1 = 10;
@@ -208,22 +226,30 @@ string1 = '10 ';
 strnig2 = 'times';
 concat = string1 + string2;   # concat = 10 times
 concat = num1 + string2;      # concat = 10 times
-</syntaxhighlight>
+}}}
 
 ==== Functions ====
 
 ====== User functions ======
-The user can define his own functions with the following sintax:<syntaxhighlight line="1">
+The user can define his own functions with the following sintax:
+
+{{{
 # User function definition
 
 def my_function(){
               # code
 }
-</syntaxhighlight>Calling them it is simply as this:<syntaxhighlight>
+}}}
+
+Calling them it is simply as this:
+
+{{{
 # User function call
 
 my_function();
-</syntaxhighlight>'''*NOTE:''' User functions does not allow parameters. All variables are global variables.
+}}}
+
+**NOTE:** User functions does not allow parameters. All variables are global variables.
 
 '''Native functions:''' 
 Some native functions use xpath to interact with the web pages (read ''[http://172.26.234.234:8080/wiki/index.php/NB_coding_guideline#Get_xpath_element get xpath]'').
