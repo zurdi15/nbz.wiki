@@ -549,7 +549,7 @@ This function allows the user to write into a file. We need first to open the fi
 {{{
 # Write function
 
-file = open('/home/{user}/tmp/test.txt, 'w');
+file = open('/path/test.txt, 'w');
 write(file, 'unidad' + '\n' + 'editorial');
 }}}
 
