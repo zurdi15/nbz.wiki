@@ -726,8 +726,10 @@ This function save a screenshot of the browser on its current state. This is use
 {{{
 # Screenshot function
 
-screenshot('/path', 'UE');
-# -> saved on /path/UE.png
+get_url('https://www.google.es');
+
+screenshot('/path', 'google');
+# -> saved on /path/google.png
 }}}
 
 ==== Data types functions ====
