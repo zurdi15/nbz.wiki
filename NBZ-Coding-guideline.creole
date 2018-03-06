@@ -696,8 +696,8 @@ execute_js('localStorage.setItem("kxunidad_kuid", "LkzdFed")');
 
 ===== - get_html (parameter1(string), parameter2(string)) =====
 This function save the html from the current web page.
-# parameter 1 -> html file name (file will be saved as .html format)
-# parameter 2 -> path where user can save the html
+# parameter 1 -> path where user can save the html
+# parameter 2 -> html file name (file will be saved as .html format)
 
 {{{
 # Get html function
