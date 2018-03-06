@@ -5,12 +5,12 @@ It also describes how to launch the bot.
 = Launching =
 * The launcher is the **navigation_bot_launcher.sh** file 
 * It has few options:
-* **-s**:   set the .nbz script
-* **-m**:   set the compilation/execution mode; cx is set by default
-** **c**:   compile only
-** **x**:   execute only
-** **cx**:   compile and execute only
-* **-d**:   enable debug mode; it is disabled by default
+** **-s**:   set the .nbz script
+** **-m**:   set the compilation/execution mode; cx is set by default
+*** **c**:   compile only
+*** **x**:   execute only
+*** **cx**:   compile and execute only
+** **-d**:   enable debug mode; it is disabled by default
 
 
 {{{
