@@ -2,7 +2,7 @@ This article details the syntax, methodology and good practices recommended to c
 
 It also describes how to launch the bot.
 
-== Launching ==
+= Launching =
 * The launcher is the **navigation_bot_launcher.sh** file 
 * It has few options:
 * **-s**:   set the .nbz script
@@ -19,16 +19,16 @@ $> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
 
 * Scripts must have .nbz extension.
 
-== Scripting ==
+= Scripting =
 
-=== Browser setup ===
+== Browser setup ==
 It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all the browsers and user-agents that the bot can use:
 
-==== Browser engines ====
+=== Browser engines ===
 * Chrome -> 'chrome'
 * Firefox -> 'firefox'
 
-==== User-agents ====
+=== User-agents ===
 * **Chrome**
 
 'Chrome on Android Mobile' 
@@ -80,7 +80,7 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 
 'Edge 13'        
 
-'Edge - Windows'           ,
+'Edge - Windows'           
 
 'Edge - Mobile'          
 
@@ -158,12 +158,12 @@ user_agent = 'Firefox on Windows'
 browser(engine, user_agent);
 }}}
 
-=== Language features ===
+== Language features ==
 
-==== Semi-colon ====
+=== Semi-colon ===
 All sentences must end with semicolon " ; ".
 
-==== Variables ====
+=== Variables ===
 Variables can be declared with direct value or using expressions.
 * Data types:
 ** Integer
@@ -232,9 +232,9 @@ concat = string1 + string2;   # concat = 10 times
 concat = num1 + string2;      # concat = 10 times
 }}}
 
-==== Functions ====
+=== Functions ===
 
-===== User functions =====
+==== User functions ====
 The user can define his own functions with the following sintax:
 
 
@@ -261,9 +261,9 @@ my_function();
 
 Some native functions use xpath to interact with the web pages
 
-===== Basic functions =====
+==== Basic functions ====
 
-====== **- browser (parameter1(string), parameter2(string))** ======
+===== - browser (parameter1(string), parameter2(string)) =====
 This function init the web browser
 # parameter 1 -> browser engine
 # parameter 2 -> user-agent
@@ -275,7 +275,7 @@ This function init the web browser
 browser('chrome', 'Opera on Mac');
 }}}
 
-====== **- get_url (parameter1(string))** ======
+===== - get_url (parameter1(string)) =====
 Browser load the url
 # parameter -> target url
 
@@ -286,7 +286,7 @@ Browser load the url
 get_url('http://www.google.es');
 }}}
 
-====== **- fill (parameter1(string), parameter2(integer) | (string) | (special-key), ..., parameterN(string) | (integer) | (special-key))** ======
+===== - fill (parameter1(string), parameter2(integer) | (string) | (special-key), ..., parameterN(string) | (integer) | (special-key)) =====
 Fill the element (usually a field) with given parameters. Also, NB provides you some keywords to emulate special keys.
 # parameter 1 -> field xpath
 # parameter 2 to parameter N -> list of inputs (strings or special keys)
@@ -305,7 +305,7 @@ fill(field_xpath, 'foobar');
 fill(field_xpath, 'foo', 'bar', 'ENTER');
 }}}
 
-====== **- clear (parameter1(string))** ======
+===== - clear (parameter1(string)) =====
 This function clear the text field.
 *# parameter 1 -> element xpath
 
@@ -317,7 +317,7 @@ field_xpath = '/html/body/div/div[1]/div[1]/div[1]/div/input';
 clear(field_xpath);
 }}}
 
-====== **- click (parameter1(string))** ======
+===== - click (parameter1(string)) =====
 This function clicks any element of the web page.
 *# parameter 1 -> element xpath
 
@@ -329,7 +329,7 @@ button_xpath = '/html/body/div/div[1]/div[1]/div[3]/button';
 click(button_xpath);
 }}}
 
-====== **- select (parameter1(string), parameter2(string))** ======
+===== - select (parameter1(string), parameter2(string)) =====
 This function allow the user to select an option from a selector.
 *# parameter 1 -> selector xpath
 *# parameter 2 -> option xpath
@@ -343,7 +343,7 @@ option_xpath = '/html/body/div/div[1]/div[1]/div[2]/div/div/ul/li[2]';
 select(selector_xpath, option_xpath );
 }}}
 
-====== **- wait (parameter1(integer))** ======
+===== - wait (parameter1(integer)) =====
 This function allows the user to wait X seconds before resuming the script.
 # parameter 1 -> seconds
 
@@ -353,7 +353,7 @@ This function allows the user to wait X seconds before resuming the script.
 wait(10);
 }}}
 
-====== **- back ()** ======
+===== - back () =====
 This function allows the user to go back in the navigation history
 {{{
 # Back function
@@ -361,7 +361,7 @@ This function allows the user to go back in the navigation history
 back();
 }}}
 
-====== **- forward ()** ======
+===== - forward () =====
 This function allows the user to go forward in the navigation history
 {{{
 # Forward function
@@ -369,7 +369,7 @@ This function allows the user to go forward in the navigation history
 forward();
 }}}
 
-====== **- refresh ()** ======
+===== - refresh () =====
 This function allows the user to refresh the web page
 {{{
 # Refresh function
@@ -377,7 +377,7 @@ This function allows the user to refresh the web page
 refresh();
 }}}
 
-====== **- get_text (parameter1(string))** ======
+===== - get_text (parameter1(string)) =====
 This function get the visible text from a web page element.
 # parameter 1 -> element xpath
 
@@ -387,7 +387,7 @@ This function get the visible text from a web page element.
 table_text = get_text('//*[@id="classific"]');
 }}}
 
-====== **- current_url ()** ======
+===== - current_url () =====
 This functions returns current browser url
 {{{
 # Current url function
@@ -401,9 +401,9 @@ cu = current_url();
 print(cu); # -> https://www.google.es
 }}}
 
-===== Sniffering functions =====
+==== Sniffering functions ====
 
-====== **- check_net (parameter1(string), parameter2(string), ..., parameterN(string))** ======
+===== - check_net (parameter1(string), parameter2(string), ..., parameterN(string)) =====
 This function allows the user to check if a network request has been made correctly. The user can choose to check requests using multiple parameters, a single word or a sentence.
 # parameter 1 -> type:
 ## 'params'
@@ -414,7 +414,7 @@ This function allows the user to check if a network request has been made correc
 ## status_code -> request status code
 ## timestamp -> request timestamp
 # parameter 3 to parameter N-1 -> list of parameters or keyword in a single request*
-'''*NOTE''': keyword mode only allows one keyword
+**NOTE**: keyword mode only allows one keyword
 {{{
 # Check_net function
 
@@ -424,7 +424,7 @@ req_status_code = check_net('params', 'status_code', 'event_id=JHfdG');
 req_timestamp = check_net('params', 'timestamp', 'event_id=JHfdG');
 }}}
 
-====== **- export_net_report (parameter1(string))** ======
+===== - export_net_report (parameter1(string)) =====
 This function enables to save a complete net report of the bot script session on a .csv.
 # parameter 1 -> name to store the report.
 It will be stored at '''/path/net_reports/{script_name}/complete_net_log_{parameter1}.csv'''
@@ -436,7 +436,7 @@ browser('chrome', 'Chrome on Windows');
 export_net_report('test'); # stored at /path/net_reports/{script_name}/complete_net_log_test.csv
 }}}
 
-====== **- reset_har ()** ======
+===== - reset_har () =====
 This function reset the HAR log (http request log to check petitions with check_net())
 {{{
 # Reset HAR function
