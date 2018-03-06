@@ -427,13 +427,13 @@ req_timestamp = check_net('params', 'timestamp', 'event_id=JHfdG');
 ===== - export_net_report (parameter1(string)) =====
 This function enables to save a complete net report of the bot script session on a .csv.
 # parameter 1 -> name to store the report.
-It will be stored at '''/path/net_reports/{script_name}/complete_net_log_{parameter1}.csv'''
+It will be stored at **out/net_reports/{script_name}/complete_net_log_{parameter1}.csv**
 {{{
 # Export net report function
 
 browser('chrome', 'Chrome on Windows');
 
-export_net_report('test'); # stored at /path/net_reports/{script_name}/complete_net_log_test.csv
+export_net_report('test'); # stored at out/net_reports/{script_name}/complete_net_log_test.csv
 }}}
 
 ===== - reset_har () =====
@@ -538,7 +538,7 @@ This function open a file to use it in your script.
 {{{
 # Open function
 
-url_list = open('/path/navigation_bot/test/url_list.txt', 'r');
+url_list = open('navigation_bot/test/url_list.txt', 'r');
 }}}
 
 ===== - write (parameter1(file), parameter2(string)) =====
@@ -549,7 +549,7 @@ This function allows the user to write into a file. We need first to open the fi
 {{{
 # Write function
 
-file = open('/path/test.txt, 'w');
+file = open('navigation_bot/test/url_list.txt', 'w');
 write(file, 'unidad' + '\n' + 'editorial');
 }}}
 
@@ -563,7 +563,7 @@ This function allows the user to write a table from a web into a csv format. Add
 {{{
 # Write table as csv function
 
-file = open('/path/test.csv', 'w');
+file= open('navigation_bot/test/url_list.txt', 'w');
 
 table = get_element('table_xpath');
 
@@ -577,14 +577,14 @@ This function close one file previously opened. Designed to close the file befor
 {{{
 # Close function
 
-write_list = open('/path/navigation_bot/test/test.txt', 'w');
+write_list = open('navigation_bot/test/test.txt', 'w');
 write(write_list, 'https://www.google.es' + '\n' +
                   'https://www.google.fr' + '\n' +
                   'https://www.google.it');
 
 close(write_list); # Close before reopen
 
-url_list = open('/path/navigation_bot/test/test.txt', 'r');
+url_list = open('navigation_bot/test/test.txt', 'r');
 }}}
 
 ===== - get_local_storage (parameter1(string)) =====
@@ -848,7 +848,7 @@ for(i, 10, +){
 {{{
 # Foreach loop
 
-url_list = open('/path/navigation_bot/test/url_list.txt', 'r');
+url_list = open('navigation_bot/test/url_list.txt', 'r');
 
 url = '';
 
