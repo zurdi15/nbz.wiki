@@ -230,7 +230,7 @@ concat = num1 + string2;      # concat = 10 times
 
 ==== Functions ====
 
-====== User functions ======
+===== User functions =====
 The user can define his own functions with the following sintax:
 
 {{{
@@ -251,8 +251,9 @@ my_function();
 
 **NOTE:** User functions does not allow parameters. All variables are global variables.
 
-'''Native functions:''' 
-Some native functions use xpath to interact with the web pages (read ''[http://172.26.234.234:8080/wiki/index.php/NB_coding_guideline#Get_xpath_element get xpath]'').
+**Native functions:**
+
+Some native functions use xpath to interact with the web pages
 
 ===== Basic functions =====
 
