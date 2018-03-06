@@ -257,7 +257,7 @@ Some native functions use xpath to interact with the web pages
 
 ===== Basic functions =====
 
-====== - browser (parameter1(string), parameter2(string)) ======
+====== **- browser (parameter1(string), parameter2(string))** ======
 This function init the web browser
 # parameter 1 -> browser engine
 # parameter 2 -> user-agent
