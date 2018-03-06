@@ -414,7 +414,8 @@ This function allows the user to check if a network request has been made correc
 ## status_code -> request status code
 ## timestamp -> request timestamp
 # parameter 3 to parameter N-1 -> list of parameters or keyword in a single request*
-'''*NOTE''': keyword mode only allows one keyword
+
+**NOTE**: keyword mode only allows one keyword
 {{{
 # Check_net function
 
