@@ -116,24 +116,25 @@ my_function();
 == Native functions ==
 
 Some native functions use xpath to interact with the web pages.
+
 What is xpath?: **TODO url to xpath explanation**
 
 **Function index:**
 # Basic functions
-'browser'               
-'get_url'               
-'fill'                 
-'clear'                
-'click'                
-'select'               
-'wait'                 
-'back'                 
-'forward'              
-'refresh'              
-'get_text'             
-'current_url'          
+* 'browser'               
+* 'get_url'               
+* 'fill'                 
+* 'clear'                
+* 'click'                
+* 'select'               
+* 'wait'                 
+* 'back'                 
+* 'forward'              
+* 'refresh'              
+* 'get_text'             
+* 'current_url'          
 
-# Sniffering functions
+## Sniffering functions
 'check_net'            
 'reset_har'            
 'export_net_report'    
