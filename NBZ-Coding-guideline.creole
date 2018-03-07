@@ -22,7 +22,7 @@ $> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
 = Scripting =
 
 == Browser setup ==
-It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all the browsers and user-agents that the bot can use:
+It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all supported browsers and user-agents:
 
 === Browser engines ===
 * Chrome -> 'chrome'
