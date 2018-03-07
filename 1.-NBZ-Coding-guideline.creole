@@ -158,7 +158,7 @@ fill(field_xpath, 'foobar');
 fill(field_xpath, 'foo', 'bar', 'ENTER');
 }}}
 
-===== - clear (parameter1(string)) =====
+==== - clear (parameter1(string)) ====
 This function clear the text field.
 *# parameter 1 -> element xpath
 
@@ -168,7 +168,7 @@ This function clear the text field.
 clear(field_xpath);
 }}}
 
-===== - click (parameter1(string)) =====
+==== - click (parameter1(string)) ====
 This function clicks any element of the web page.
 *# parameter 1 -> element xpath
 
@@ -178,7 +178,7 @@ This function clicks any element of the web page.
 click(button_xpath);
 }}}
 
-===== - select (parameter1(string), parameter2(string)) =====
+==== - select (parameter1(string), parameter2(string)) ====
 This function allow the user to select an option from a selector.
 *# parameter 1 -> selector xpath
 *# parameter 2 -> option xpath
@@ -189,7 +189,7 @@ This function allow the user to select an option from a selector.
 select(selector_xpath, option_xpath );
 }}}
 
-===== - wait (parameter1(integer)) =====
+==== - wait (parameter1(integer)) ====
 This function allows the user to wait X seconds before resuming the script.
 # parameter 1 -> seconds
 
@@ -199,7 +199,7 @@ This function allows the user to wait X seconds before resuming the script.
 wait(10);
 }}}
 
-===== - back () =====
+==== - back () ====
 This function allows the user to go back in the navigation history
 {{{
 # Back function
@@ -207,7 +207,7 @@ This function allows the user to go back in the navigation history
 back();
 }}}
 
-===== - forward () =====
+==== - forward () ====
 This function allows the user to go forward in the navigation history
 {{{
 # Forward function
@@ -215,7 +215,7 @@ This function allows the user to go forward in the navigation history
 forward();
 }}}
 
-===== - refresh () =====
+==== - refresh () ====
 This function allows the user to refresh the web page
 {{{
 # Refresh function
@@ -223,7 +223,7 @@ This function allows the user to refresh the web page
 refresh();
 }}}
 
-===== - get_text (parameter1(string)) =====
+==== - get_text (parameter1(string)) ====
 This function get the visible text from a web page element.
 # parameter 1 -> element xpath
 
@@ -233,7 +233,7 @@ This function get the visible text from a web page element.
 table_text = get_text(table_xpath);
 }}}
 
-===== - current_url () =====
+==== - current_url () ====
 This functions returns current browser url
 {{{
 # Current url function
@@ -247,9 +247,9 @@ cu = current_url();
 print(cu); # -> 'https://www.github.com/zurdi15/navigation_bot'
 }}}
 
-==== Sniffering functions ====
+=== Sniffering functions ===
 
-===== - check_net (parameter1(string), parameter2(string), ..., parameterN(string)) =====
+==== - check_net (parameter1(string), parameter2(string), ..., parameterN(string)) ====
 This function allows the user to check if a network request has been made correctly. The user can choose to check requests using multiple parameters, a single word or a sentence.
 # parameter 1 -> type:
 ## 'params'
@@ -270,7 +270,7 @@ req_status_code = check_net('params', 'status_code', 'q=github');
 req_timestamp = check_net('params', 'timestamp', 'q=github');
 }}}
 
-===== - export_net_report (parameter1(string)) =====
+==== - export_net_report (parameter1(string)) ====
 This function enables to save a complete net report of the bot script session on a .csv.
 # parameter 1 -> name to store the report.
 It will be stored at **out/net_reports/{script_name}/complete_net_log_{parameter1}.csv**
@@ -282,7 +282,7 @@ browser('chrome', 'Chrome on Windows');
 export_net_report('test'); # stored at out/net_reports/{script_name}/complete_net_log_test.csv
 }}}
 
-===== - reset_har () =====
+==== - reset_har () ====
 This function reset the HAR log (http request log to check petitions with check_net())
 {{{
 # Reset HAR function
@@ -300,9 +300,9 @@ get_url('https://www.github.com/zurdi5/');
 check_net('params', 'status_code', 'q=github');
 }}}
 
-==== Advanced functions ====
+=== Advanced functions ===
 
-===== - print (parameter1(string)) =====
+==== - print (parameter1(string)) ====
 Basic print function
 # parameter 1 -> something to print
 
@@ -317,7 +317,7 @@ print('Hello ' + a + b);
 $> Hello 10 times
 }}}
 
-===== - random (parameter1(integer), parameter2(integer)) =====
+==== - random (parameter1(integer), parameter2(integer)) ====
 This function returns one random integer number between two limits.
 # parameter 1 -> initial limit random number
 # parameter 2 -> final limit random number
@@ -330,7 +330,7 @@ num = random(0, 10);
 print(num);   # 6
 }}}
 
-===== - get_timestamp ([parameter1(string)]) =====
+==== - get_timestamp ([parameter1(string)]) ====
 This function returns actual system timestamp. 
 
 Without parameters, it returns complete timestamp as: year-month-day hour:minute:second
@@ -359,7 +359,7 @@ ts2 = get_timestamp('%H:%M:%S');
 print(ts2); # -> 10:15:16
 }}}
 
-===== - timestamp_diff (parameter1(string), parameter2(string)) =====
+==== - timestamp_diff (parameter1(string), parameter2(string)) ====
 This function returns the difference by subtracting two dates. Both dates must be like: %Y-%m-%d %H:%M:%S to be subtracted.
 # parameter 1 -> date 1 (string)
 # parameter 2 -> date 2 (string)
@@ -373,7 +373,7 @@ d2 = get_timestamp();
 dif = timestamp_diff(d2, d1);
 }}}
 
-===== - open (parameter1(string), parameter2(string)) =====
+==== - open (parameter1(string), parameter2(string)) ====
 This function open a file to use it in your script. 
 # parameter 1 -> file path
 # parameter 2 -> mode
@@ -387,7 +387,7 @@ This function open a file to use it in your script.
 url_list = open('navigation_bot/test/url_list.txt', 'r');
 }}}
 
-===== - write (parameter1(file), parameter2(string)) =====
+==== - write (parameter1(file), parameter2(string)) ====
 This function allows the user to write into a file. We need first to open the file in 'w' or 'a' mode. Writing '\n' write next in a new line.
 # parameter 1 -> file variable
 # parameter 2 -> value to write
@@ -399,7 +399,7 @@ file = open('navigation_bot/test/url_list.txt', 'w');
 write(file, 'github' + '\n' + 'zurdi15');
 }}}
 
-===== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), [parameter4(string)]) =====
+==== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), [parameter4(string)]) ====
 This function allows the user to write a table from a web into a csv format. Additionally, you can add some columns to the left of the table.
 # parameter 1 -> table (web element)
 # parameter 2 -> file (.csv where you will write)
@@ -416,7 +416,7 @@ table = get_element('table_xpath');
 write_table_as_csv(table, file, '|', 'col1|col2|');
 }}}
 
-===== - close (parameter1(file)) =====
+==== - close (parameter1(file)) ====
 This function close one file previously opened. Designed to close the file before reopen it in other mode.
 # parameter 1 -> file variable
 
@@ -433,7 +433,7 @@ close(write_list); # Close before reopen
 url_list = open('navigation_bot/test/url_list.txt', 'r');
 }}}
 
-===== - get_local_storage (parameter1(string)) =====
+==== - get_local_storage (parameter1(string)) ====
 This functions allows the user to get a value from a local storage variable. This function only works with the current site you are in the browser.
 # parameter 1 -> local storage variable name
 
@@ -443,7 +443,7 @@ This functions allows the user to get a value from a local storage variable. Thi
 set_local_storage('var_ls', 'foobar');
 }}}
 
-===== - set_local_storage (parameter1(string), parameter2(string | integer)) =====
+==== - set_local_storage (parameter1(string), parameter2(string | integer)) ====
 This function allows the user to set a value into a local storage variable. This function only works with the current site you are in the browser.
 # parameter 1 -> local storage variable name
 # parameter 2 -> value
@@ -454,7 +454,7 @@ This function allows the user to set a value into a local storage variable. This
 set_local_storage('var_ls', 'foobar');
 }}}
 
-===== - get_cookie (parameter1(string)) =====
+==== - get_cookie (parameter1(string)) ====
 This functions allows the user to get a value from a cookie. This function only works with the current site you are in the browser.
 # parameter 1 -> cookie name
 
@@ -464,7 +464,7 @@ This functions allows the user to get a value from a cookie. This function only 
 cookie = get_cookie('cookie1');
 }}}
 
-===== - set_cookie (parameter1(string), parameter2(string | integer)) =====
+==== - set_cookie (parameter1(string), parameter2(string | integer)) ====
 This function allows the user to set a value into a cookie. This function only works with the current site you are in the browser.
 # parameter 1 -> cookie name
 # parameter 2 -> value
@@ -475,7 +475,7 @@ This function allows the user to set a value into a cookie. This function only w
 set_cookie('cookie1', '1F318543a18146a8bbfcggg1496217762');
 }}}
 
-===== - get_element (parameter1(string)) =====
+==== - get_element (parameter1(string)) ====
 This function returns a web element object from the web page.
 # parameter 1 -> web element xpath
 
@@ -485,7 +485,7 @@ This function returns a web element object from the web page.
 table = get_element(table_xpath);
 }}}
 
-===== - children_num (parameter1(webelement)) =====
+==== - children_num (parameter1(webelement)) ====
 This function returns the number of children of a web element.
 # parameter 1 -> web element
 
@@ -497,7 +497,7 @@ selector = get_element(selector_xpath);
 options = children_num(selector);
 }}}
 
-===== - page_load_time () =====
+==== - page_load_time () ====
 This functions returns the time it takes the page to load in seconds.
 {{{
 # Page load time function
@@ -508,7 +508,7 @@ get_url('https://www.github.com/zurdi15/navigation_bot');
 time = page_load_time();
 }}}
 
-===== - scroll_to_bottom () =====
+==== - scroll_to_bottom () ====
 This function scrolls to the bottom of the web page.
 {{{
 # Scroll to bottom function
@@ -518,7 +518,7 @@ get_url('https://www.github.com/zurdi15/navigation_bot');
 scroll_to_bottom();
 }}}
 
-===== - scroll_to_top () =====
+==== - scroll_to_top () ====
 This function scrolls to the top of the web page.
 {{{
 # Scroll to top function
@@ -528,7 +528,7 @@ get_url('https://www.github.com/zurdi15/navigation_bot');
 scroll_to_top();
 }}}
 
-===== - execute_js (parameter1(string)) =====
+==== - execute_js (parameter1(string)) ====
 This function allows the user to execute javascript into the browser, getting or setting anything. Also you can interact with the web like buttons, iframes, etc)
 # parameter 1 -> command to execute
 
@@ -540,7 +540,7 @@ kuid = execute_js('return localStorage.getItem("var_ls")');
 execute_js('localStorage.setItem("var_ls", "foobar")');
 }}}
 
-===== - get_html (parameter1(string), parameter2(string)) =====
+==== - get_html (parameter1(string), parameter2(string)) ====
 This function save the html from the current web page.
 # parameter 1 -> path where user can save the html
 # parameter 2 -> html file name (file will be saved as .html format)
@@ -554,7 +554,7 @@ get_html('/path/nb_html', 'github_nb');
 # -> saved on /path/nb_html/github_nb.html
 }}}
 
-===== - get_element_html (parameter1(string)) =====
+==== - get_element_html (parameter1(string)) ====
 This function returns the html code of a web element
 # parameter 1 -> web element xpath
 
@@ -564,7 +564,7 @@ This function returns the html code of a web element
 html = get_element_html(element_xpath);
 }}}
 
-===== - screenshot (parameter1(string), parameter2(string)) =====
+==== - screenshot (parameter1(string), parameter2(string)) ====
 This function save a screenshot of the browser on its current state. This is useful to track in a visual way each step of the script.
 # parameter 1 -> path where user can save the screenshot
 # parameter 2 -> screenshot file name (file will be saved as .png format)
@@ -578,9 +578,9 @@ screenshot('/path', 'github_nb');
 # -> saved on /path/github_nb.png
 }}}
 
-==== Data types functions ====
+=== Data types functions ===
 
-===== - int (parameter1(float | string)) =====
+==== - int (parameter1(float | string)) ====
 Cast to integer type.
 # parameter 1 -> value | variable to cast
 
@@ -594,7 +594,7 @@ b = '15';
 b = int(b);
 }}}
 
-===== - float (parameter1(integer | string)) =====
+==== - float (parameter1(integer | string)) ====
 Casto to float type.
 # parameter 1 -> value | variable to cast
 
@@ -608,7 +608,7 @@ b = '15.0';
 b = float(b);
 }}}
 
-===== - str (parameter1(integer | float)) =====
+==== - str (parameter1(integer | float)) ====
 Cast to string type.
 # parameter 1 -> value | variable to cast
 
@@ -622,7 +622,7 @@ b = 15.0;
 b = str(b);
 }}}
 
-===== - sub_str (parameter1(string), parameter2(integer), [parameter3(integer)]) =====
+==== - sub_str (parameter1(string), parameter2(integer), [parameter3(integer)]) ====
 This function returns substring from bigger string. It allows reverse substring.
 # parameter 1 -> string to substring
 # parameter 2 -> initial character
@@ -643,7 +643,7 @@ d = sub_str(a, -3);
 print(d); # -> bot
 }}}
 
-===== - len (parameter1(string)) =====
+==== - len (parameter1(string)) ====
 This function returns the lenght of a compatible data type.
 # parameter 1 -> value | variable
 
@@ -656,7 +656,7 @@ l = len(a);
 print(l); # -> 14
 }}}
 
-===== - find (parameter1(string), parameter2(string)) =====
+==== - find (parameter1(string), parameter2(string)) ====
 This function returns the position where the substring is found. If don't exists, it returns -1.
 # parameter 1 -> string where you want search
 # parameter 2 -> string you want to find
@@ -673,7 +673,7 @@ f = find(a, 'bot'); # -> 11
 f = find(a, 'foobar'); # -> -1
 }}}
 
-=== Flow control sentences ===
+== Flow control sentences ==
 * **for (start(integer), end(integer), mode){ #sentences }**
 ** Available modes:
 **# +      -> increase one position per iteration
