@@ -122,67 +122,98 @@ What is xpath?: **TODO url to xpath explanation**
 === Function index: ===
 * Basic functions
 
-** [[browser|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]
+[[browser|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]**
             
-** [[get_url|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_url-parameter1string]]'
+[[get_url|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_url-parameter1string]]
                
-** 'fill'             
+[[fill|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--fill-parameter1string-parameter2integer--string--special-key--parameternstring--integer--special-key]]
 
-** 'clear'                
+[[clear|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--clear-parameter1string]]                
 
-** 'click'                
+[[click|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--click-parameter1string]]
 
-** 'select'               
+[[select|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--select-parameter1string-parameter2string]]
 
-** 'wait'                 
+[[wait|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--wait-parameter1integer]]          
 
-** 'back'                 
+[[back|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--back-]]               
 
-** 'forward'              
+[[forward|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--forward-]]              
 
-** 'refresh'              
+[[refresh|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--refresh-]]            
 
-** 'get_text'             
+[[get_text|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_text-parameter1string]]            
 
-** 'current_url'          
+[[current_url|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--current_url-]]          
 
 
 * Sniffering functions
-** 'check_net'            
-** 'reset_har'            
-** 'export_net_report'    
+
+[[check_net'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--check_net-parameter1string-parameter2string--parameternstring]]       
+
+[[export_net_report'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--export_net_report-parameter1string]]
+
+[[reset_har'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--reset_har-]]
+
 
 * Advanced functions
-** 'print'                
-** 'random'               
-** 'get_timestamp'        
-** 'timestamp_diff'       
-** 'open'                 
-** 'write'                
-** 'write_table_as_csv'   
-** 'close'                
-** 'get_local_storage'    
-** 'set_local_storage'    
-** 'get_cookie'           
-** 'set_cookie'           
-** 'get_element'          
-** 'children_num'         
-** 'page_load_time'       
-** 'scroll_to_bottom'     
-** 'scroll_to_top'        
-** 'execute_js'           
-** 'set_timeout'          
-** 'get_html'             
-** 'get_element_html'     
-** 'screenshot'           
+
+[[print'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--print-parameter1string]]
+
+[[random'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--random-parameter1integer-parameter2integer]]               
+
+[[get_timestamp'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_timestamp-parameter1string]]        
+
+[[timestamp_diff'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--timestamp_diff-parameter1string-parameter2string]]       
+
+[[open'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--open-parameter1string-parameter2string]]                 
+
+[[write'https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--write-parameter1file-parameter2string|]]                
+
+[[write_table_as_csv'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--write_table_as_csv-parameter1webelement-parameter2file-parameter3string-parameter4string]]   
+
+[[close'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--close-parameter1file]]                
+
+[[get_local_storage'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_local_storage-parameter1string]]    
+
+[[set_local_storage'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--set_local_storage-parameter1string-parameter2string--integer]]    
+
+[[get_cookie'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_cookie-parameter1string]]           
+
+[[set_cookie'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--set_cookie-parameter1string-parameter2string--integer]]           
+
+[[get_element'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_element-parameter1string]]          
+
+[[children_num'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--children_num-parameter1webelement]]         
+
+[[page_load_time'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--page_load_time-]]       
+
+[[scroll_to_bottom'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--scroll_to_bottom-]]     
+
+[[scroll_to_top'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--scroll_to_top-]]        
+
+[[execute_js'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--execute_js-parameter1string]]                   
+
+[[get_html'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_html-parameter1string-parameter2string]]             
+
+[[get_element_html'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_element_html-parameter1string]]     
+
+[[screenshot'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--screenshot-parameter1string-parameter2string]]           
+
 
 * Data types functions
-** 'int'                  
-** 'float'                
-** 'str'                  
-** 'sub_str'              
-** 'len'                  
-** 'find'
+
+[[int'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--int-parameter1float--string]]                  
+
+[[float'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--float-parameter1integer--string]]                
+
+[[str'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--str-parameter1integer--float]]                  
+
+[[sub_str'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--sub_str-parameter1string-parameter2integer-parameter3integer]]              
+
+[[len'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--len-parameter1string]]                  
+
+[[find'|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--find-parameter1string-parameter2string]]
 
 
 === Basic functions ===
