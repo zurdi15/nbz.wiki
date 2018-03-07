@@ -1,23 +1,5 @@
 This article details the syntax, methodology and good practices recommended to code in NBZ.
 
-It also describes how to launch the bot.
-
-= Launching =
-* The launcher is the **navigation_bot_launcher.sh** file 
-* It has few options:
-** **-s**:   set the .nbz script
-** **-m**:   set the compilation/execution mode; cx is set by default
-*** **c**:   compile only
-*** **x**:   execute only
-*** **cx**:   compile and execute only
-** **-d**:   enable debug mode; it is disabled by default
-
-{{{
-$> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
-}}}
-
-* Scripts must have .nbz extension.
-
 = Scripting =
 
 == Browser setup ==
