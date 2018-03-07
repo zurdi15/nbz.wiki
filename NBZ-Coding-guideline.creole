@@ -164,7 +164,7 @@ browser(engine, user_agent);
 All sentences must end with semicolon " ; ".
 
 === Variables ===
-Variables can be declared with direct value or using expressions.
+
 * Data types:
 ** Integer
 ** Float
