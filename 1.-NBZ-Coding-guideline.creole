@@ -122,18 +122,30 @@ What is xpath?: **TODO url to xpath explanation**
 === Function index: ===
 * Basic functions
 
-[[Browser|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]               
-** 'get_url'               
-** 'fill'                 
+** [[browser|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]
+            
+** [[get_url|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_url-parameter1string]]'
+               
+** 'fill'             
+
 ** 'clear'                
+
 ** 'click'                
+
 ** 'select'               
+
 ** 'wait'                 
+
 ** 'back'                 
+
 ** 'forward'              
+
 ** 'refresh'              
+
 ** 'get_text'             
+
 ** 'current_url'          
+
 
 * Sniffering functions
 ** 'check_net'            
