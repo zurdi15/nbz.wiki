@@ -193,7 +193,7 @@ boolean_var_false = false;
 boolean_var_1 = 2 > 1;
 boolean_var_2 = int_var == int_var_2;
 
-url_list = open('/path/navigation_bot/test/url_list.txt', 'r');
+url_list = open('navigation_bot/test/url_list.txt', 'r');
 
 table = get_element('table_xpath');
 }}}
@@ -283,7 +283,7 @@ Browser load the url
 {{{
 # Url function
 
-get_url('http://www.google.es');
+get_url('http://www.github.com/zurdi15/navigation_bot');
 }}}
 
 ===== - fill (parameter1(string), parameter2(integer) | (string) | (special-key), ..., parameterN(string) | (integer) | (special-key)) =====
@@ -299,8 +299,6 @@ Fill the element (usually a field) with given parameters. Also, NB provides you 
 {{{
 # Fill function
 
-field_xpath = '/html/body/div/div[1]/div[1]/div[1]/div/input';
-
 fill(field_xpath, 'foobar');
 fill(field_xpath, 'foo', 'bar', 'ENTER');
 }}}
@@ -312,8 +310,6 @@ This function clear the text field.
 {{{
 # Clear function
 
-field_xpath = '/html/body/div/div[1]/div[1]/div[1]/div/input';
-
 clear(field_xpath);
 }}}
 
@@ -323,8 +319,6 @@ This function clicks any element of the web page.
 
 {{{
 # Click function
-
-button_xpath = '/html/body/div/div[1]/div[1]/div[3]/button';
 
 click(button_xpath);
 }}}
@@ -336,9 +330,6 @@ This function allow the user to select an option from a selector.
 
 {{{
 # Select function
-
-selector_xpath = '/html/body/div/div[1]/div[1]/div[2]/div/span';
-option_xpath = '/html/body/div/div[1]/div[1]/div[2]/div/div/ul/li[2]';
 
 select(selector_xpath, option_xpath );
 }}}
@@ -384,7 +375,7 @@ This function get the visible text from a web page element.
 {{{
 # Get text function
 
-table_text = get_text('//*[@id="classific"]');
+table_text = get_text(table_xpath);
 }}}
 
 ===== - current_url () =====
@@ -394,11 +385,11 @@ This functions returns current browser url
 
 browser('chrome', 'Opera on Mac);
 
-get_url('https://www.google.es');
+get_url('https://www.github.com/zurdi15/navigation_bot');
 
 cu = current_url();
 
-print(cu); # -> https://www.google.es
+print(cu); # -> 'https://www.github.com/zurdi15/navigation_bot'
 }}}
 
 ==== Sniffering functions ====
@@ -418,10 +409,10 @@ This function allows the user to check if a network request has been made correc
 {{{
 # Check_net function
 
-req_ok = check_net('params', 'request_ok', 'event_id=JHfdG');
-req_url = check_net('params', 'url', 'event_id=JHfdG');
-req_status_code = check_net('params', 'status_code', 'event_id=JHfdG');
-req_timestamp = check_net('params', 'timestamp', 'event_id=JHfdG');
+req_ok = check_net('params', 'request_ok', 'q=github');
+req_url = check_net('params', 'url', 'q=github');
+req_status_code = check_net('params', 'status_code', 'q=github');
+req_timestamp = check_net('params', 'timestamp', 'q=github');
 }}}
 
 ===== - export_net_report (parameter1(string)) =====
@@ -443,15 +434,15 @@ This function reset the HAR log (http request log to check petitions with check_
 
 browser('chrome', 'Chrome on Ubuntu');
 
-get_url('https://www.elmundo.es);
+get_url('https://www.github.com/zurdi5/navigation_bot');
 
-check_net('params', 'status_code', 'event_id=gdGFrfg');
+check_net('params', 'status_code', 'q=github');
 
 reset_har();
 
-get_url('https://www.marca.com');
+get_url('https://www.github.com/zurdi5/');
 
-check_net('params', 'status_code', 'event_id=gdGFrfg');
+check_net('params', 'status_code', 'q=github');
 }}}
 
 ==== Advanced functions ====
@@ -521,7 +512,7 @@ This function returns the difference by subtracting two dates. Both dates must b
 {{{
 # Timestamp diff function
 
-d1 = check_net('params', 'kuid=foobar', 'timestamp');
+d1 = check_net('params', 'q=github', 'timestamp');
 d2 = get_timestamp();
 
 dif = timestamp_diff(d2, d1);
@@ -550,7 +541,7 @@ This function allows the user to write into a file. We need first to open the fi
 # Write function
 
 file = open('navigation_bot/test/url_list.txt', 'w');
-write(file, 'unidad' + '\n' + 'editorial');
+write(file, 'github' + '\n' + 'zurdi15');
 }}}
 
 ===== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), [parameter4(string)]) =====
@@ -577,14 +568,14 @@ This function close one file previously opened. Designed to close the file befor
 {{{
 # Close function
 
-write_list = open('navigation_bot/test/test.txt', 'w');
+write_list = open('navigation_bot/test/url_list.txt', 'w');
 write(write_list, 'https://www.google.es' + '\n' +
                   'https://www.google.fr' + '\n' +
                   'https://www.google.it');
 
 close(write_list); # Close before reopen
 
-url_list = open('navigation_bot/test/test.txt', 'r');
+url_list = open('navigation_bot/test/url_list.txt', 'r');
 }}}
 
 ===== - get_local_storage (parameter1(string)) =====
@@ -594,7 +585,7 @@ This functions allows the user to get a value from a local storage variable. Thi
 {{{
 # Set_local_storage function
 
-set_local_storage('kxunidad_kuid', 'foobar');
+set_local_storage('var_ls', 'foobar');
 }}}
 
 ===== - set_local_storage (parameter1(string), parameter2(string | integer)) =====
@@ -605,7 +596,7 @@ This function allows the user to set a value into a local storage variable. This
 {{{
 # Set_local_storage function
 
-set_local_storage('kxunidad_kuid', 'foobar');
+set_local_storage('var_ls', 'foobar');
 }}}
 
 ===== - get_cookie (parameter1(string)) =====
@@ -615,7 +606,7 @@ This functions allows the user to get a value from a cookie. This function only 
 {{{
 # Get cookie function
 
-cookie = get_cookie('UID');
+cookie = get_cookie('cookie1');
 }}}
 
 ===== - set_cookie (parameter1(string), parameter2(string | integer)) =====
@@ -626,7 +617,7 @@ This function allows the user to set a value into a cookie. This function only w
 {{{
 # Set cookie function
 
-set_cookie('UID', '1F318543a18146a8bbfcggg1496217762');
+set_cookie('cookie1', '1F318543a18146a8bbfcggg1496217762');
 }}}
 
 ===== - get_element (parameter1(string)) =====
@@ -636,7 +627,7 @@ This function returns a web element object from the web page.
 {{{
 # Get element function
 
-table = get_element('table_xpath');
+table = get_element(table_xpath);
 }}}
 
 ===== - children_num (parameter1(webelement)) =====
@@ -646,7 +637,7 @@ This function returns the number of children of a web element.
 {{{
 # Children num function
 
-selector = get_element('selector_xpath');
+selector = get_element(selector_xpath);
 
 options = children_num(selector);
 }}}
@@ -657,7 +648,7 @@ This functions returns the time it takes the page to load in seconds.
 # Page load time function
 
 browser('Chrome on Windows');
-get_url('https://www.elmundo.es');
+get_url('https://www.github.com/zurdi15/navigation_bot');
 
 time = page_load_time();
 }}}
@@ -667,7 +658,7 @@ This function scrolls to the bottom of the web page.
 {{{
 # Scroll to bottom function
 
-get_url('https://www.elmundo.es');
+get_url('https://www.github.com/zurdi15/navigation_bot');
 
 scroll_to_bottom();
 }}}
@@ -677,7 +668,7 @@ This function scrolls to the top of the web page.
 {{{
 # Scroll to top function
 
-get_url('https://www.elmundo.es');
+get_url('https://www.github.com/zurdi15/navigation_bot');
 
 scroll_to_top();
 }}}
@@ -689,9 +680,9 @@ This function allows the user to execute javascript into the browser, getting or
 {{{
 # Execute javascript function
 
-kuid = execute_js('return localStorage.getItem("kxunidad_kuid")');
+kuid = execute_js('return localStorage.getItem("var_ls")');
 
-execute_js('localStorage.setItem("kxunidad_kuid", "LkzdFed")');
+execute_js('localStorage.setItem("var_ls", "foobar")');
 }}}
 
 ===== - get_html (parameter1(string), parameter2(string)) =====
@@ -702,10 +693,10 @@ This function save the html from the current web page.
 {{{
 # Get html function
 
-get_url('https://www.google.es');
+get_url('https://www.github.com/zurdi15/navigation_bot');
 
-get_html('/path/nb_html', 'google');
-# -> saved on /path/nb_html/google.html
+get_html('/path/nb_html', 'github_nb');
+# -> saved on /path/nb_html/github_nb.html
 }}}
 
 ===== - get_element_html (parameter1(string)) =====
@@ -715,7 +706,7 @@ This function returns the html code of a web element
 {{{
 # Get element html
 
-html = get_element_html('element_xpath');
+html = get_element_html(element_xpath);
 }}}
 
 ===== - screenshot (parameter1(string), parameter2(string)) =====
@@ -726,10 +717,10 @@ This function save a screenshot of the browser on its current state. This is use
 {{{
 # Screenshot function
 
-get_url('https://www.google.es');
+get_url('https://www.github.com/zurdi15/navigation_bot');
 
-screenshot('/path', 'google');
-# -> saved on /path/google.png
+screenshot('/path', 'github_nb');
+# -> saved on /path/github_nb.png
 }}}
 
 ==== Data types functions ====
@@ -785,16 +776,16 @@ This function returns substring from bigger string. It allows reverse substring.
 {{{
 # Sub string function
 
-a = 'Unidad Editorial';
+a = 'github navigation bot';
 
 b = sub_str(a, 0, 6);
-print(b); # -> Unidad
+print(b); # -> github
 
-c = sub_str(a, 7, 16);
-print(c); # -> Editorial
+c = sub_str(a, 7, 17);
+print(c); # -> navigation
 
-d = sub_str(a, -9);
-print(d); # -> Editorial
+d = sub_str(a, -3);
+print(d); # -> bot
 }}}
 
 ===== - len (parameter1(string)) =====
@@ -804,10 +795,10 @@ This function returns the lenght of a compatible data type.
 {{{
 # Len function
 
-a = 'Unidad Editorial';
+a = 'navigation bot';
 l = len(a);
 
-print(l); # -> 16
+print(l); # -> 14
 }}}
 
 ===== - find (parameter1(string), parameter2(string)) =====
@@ -818,11 +809,11 @@ This function returns the position where the substring is found. If don't exists
 {{{
 # Find function
 
-a = 'Unidad Editorial'
+a = 'naviagtion bot'
 
-f = find(a, 'Unidad'); # -> 0
+f = find(a, 'naviagtion '); # -> 0
 
-f = find(a, 'Editorial'); # -> 7
+f = find(a, 'bot'); # -> 11
 
 f = find(a, 'foobar'); # -> -1
 }}}
@@ -885,6 +876,6 @@ else{
 i = 0;
 while(i < 3){
        i = i + 1;
-       print('prueba ' + i);
+       print('test' + i);
 }
 }}}
