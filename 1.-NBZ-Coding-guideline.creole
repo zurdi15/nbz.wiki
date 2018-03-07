@@ -121,7 +121,7 @@ What is xpath?: **TODO url to xpath explanation**
 
 === Function index: ===
 * Basic functions
-** 'browser'               
+[[https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string|Browser]]               
 ** 'get_url'               
 ** 'fill'                 
 ** 'clear'                
