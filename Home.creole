@@ -15,11 +15,11 @@ NBZ is configured with small scripts, coded with it self-language also named nbz
 ** **-d**:   enable debug mode; it is disabled by default
 
 {{{
-$> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
+$> ./nbz_launcher.sh -s scripts/my_script.nbz
 }}}
 
 * Scripts must have .nbz extension.
 
 == Scripting on nbz ==
 Scripting on nbz language is huge simple. You can find the full documentation here:
-https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline
+https://github.com/zurdi15/nbz_v1.0/wiki/1.-NBZ-Coding-guideline
