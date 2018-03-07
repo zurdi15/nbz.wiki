@@ -1,6 +1,6 @@
 This article details the syntax, methodology and good practices recommended to code in NBZ.
 
-= Browser setup =
+//= Browser setup =//
 It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all supported browsers and user-agents:
 
 https://github.com/zurdi15/navigation_bot/wiki/2.-Browser-engines-and-user_agents
@@ -119,7 +119,7 @@ Some native functions use xpath to interact with the web pages
 
 === Basic functions ===
 
-==== - browser (parameter1(string), parameter2(string)) ====
+//==== - browser (parameter1(string), parameter2(string)) ====//
 This function init the web browser
 # parameter 1 -> browser engine
 # parameter 2 -> user-agent
