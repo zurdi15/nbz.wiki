@@ -59,10 +59,10 @@ int_var_3 = int_var + 2;
 
 float_var = 15.1;
 float_var_2 = 10.2;
-float_var_3 = float_var + int_var; # You can add number types
+float_var_3 = float_var + int_var;
 
 string_var = 'foo';
-string_var_2 = string_var + 'asd'; # You can concatenate strings
+string_var_2 = string_var + 'bar';
 
 boolean_var_true = true;
 boolean_var_false = false;
