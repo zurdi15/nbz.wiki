@@ -12,7 +12,6 @@ It also describes how to launch the bot.
 *** **cx**:   compile and execute only
 ** **-d**:   enable debug mode; it is disabled by default
 
-
 {{{
 $> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
 }}}
