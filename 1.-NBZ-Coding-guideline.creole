@@ -1,8 +1,6 @@
 This article details the syntax, methodology and good practices recommended to code in NBZ.
 
-= Scripting =
-
-== Browser setup ==
+= Browser setup =
 It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all supported browsers and user-agents:
 
 https://github.com/zurdi15/navigation_bot/wiki/2.-Browser-engines-and-user_agents
@@ -16,12 +14,12 @@ user_agent = 'Firefox on Windows'
 browser(engine, user_agent);
 }}}
 
-== Language features ==
+= Language features =
 
-=== Semi-colon ===
+== Semi-colon ==
 All sentences must end with semicolon " ; ".
 
-=== Variables ===
+== Variables ==
 
 * Data types:
 ** Integer
@@ -90,9 +88,9 @@ concat = string1 + string2;   # concat = 10 times
 concat = num1 + string2;      # concat = 10 times
 }}}
 
-=== Functions ===
+== Functions ==
 
-==== User functions ====
+=== User functions ===
 The user can define his own functions with the following sintax:
 
 
@@ -119,9 +117,9 @@ my_function();
 
 Some native functions use xpath to interact with the web pages
 
-==== Basic functions ====
+=== Basic functions ===
 
-===== - browser (parameter1(string), parameter2(string)) =====
+==== - browser (parameter1(string), parameter2(string)) ====
 This function init the web browser
 # parameter 1 -> browser engine
 # parameter 2 -> user-agent
@@ -132,7 +130,7 @@ This function init the web browser
 browser('chrome', 'Opera on Mac');
 }}}
 
-===== - get_url (parameter1(string)) =====
+==== - get_url (parameter1(string)) ====
 Browser load the url
 # parameter -> target url
 
@@ -143,7 +141,7 @@ Browser load the url
 get_url('http://www.github.com/zurdi15/navigation_bot');
 }}}
 
-===== - fill (parameter1(string), parameter2(integer) | (string) | (special-key), ..., parameterN(string) | (integer) | (special-key)) =====
+==== - fill (parameter1(string), parameter2(integer) | (string) | (special-key), ..., parameterN(string) | (integer) | (special-key)) ====
 Fill the element (usually a field) with given parameters. Also, NB provides you some keywords to emulate special keys.
 # parameter 1 -> field xpath
 # parameter 2 to parameter N -> list of inputs (strings or special keys)
