@@ -19,3 +19,7 @@ $> ./navigation_bot_launcher.sh -s scripts/my_script.nbz
 }}}
 
 * Scripts must have .nbz extension.
+
+== Scripting on nbz ==
+Scripting on nbz language is huge simple. You can find the full documentation here:
+https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline
