@@ -4,7 +4,7 @@ This article details the syntax, methodology and good practices recommended to c
 It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all supported browsers and user-agents:
 
 
-[[Supported browsers and user_agents|https://github.com/zurdi15/nbz_1/wiki/2.-Browser-engines-and-user_agents]]
+[[Supported browsers and user_agents|https://github.com/zurdi15/NBZ_1/wiki/2.-Browser-engines-and-user_agents]]
 
 {{{
 # Setting up the browser
