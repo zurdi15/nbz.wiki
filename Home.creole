@@ -1,6 +1,6 @@
 = Welcome to the NBZ wiki! =
 
-This project was launched to provide a framework to automate web browsers to scrap or test any web page, based on [[selenium webdriver|https://github.com/SeleniumHQ/selenium]]. This provides the user a higher level layer and a simpler way to create web testing scripts. Also, [[browsermob-proxy|https://github.com/AutomatedTester/browsermob-proxy-py]] is implemented as proxy into NBZ to sniffer all http requests.
+This project was launched to provide a framework to automate web browsers to scrap or test any web page, based on [[selenium webdriver|https://github.com/SeleniumHQ/selenium]]. This provides the user a higher level layer and a simpler way to create web testing scripts. Also, [[browsermob-proxy|https://github.com/AutomatedTester/browsermob-proxy-py]] is implemented as proxy into NBZ to sniff all http requests.
 
 NBZ is configured with small scripts, coded with it self-language also named nbz. The NBZ engine parse the nbz-script and execute its code.
 
