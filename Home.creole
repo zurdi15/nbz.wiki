@@ -7,6 +7,7 @@ NBZ is configured with small scripts, coded with it self-language also named nbz
 == Launching the NBZ ==
 * The launcher is the **nbz_launcher.sh** file 
 * It has few options:
+** **-h**:   show the help
 ** **-s**:   set the .nbz script
 ** **-m**:   set the compilation/execution mode; cx is set by default
 *** **c**:   compile only
