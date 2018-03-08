@@ -1,4 +1,4 @@
-This article details the syntax, methodology and good practices recommended to code in NBZ.
+This article details the syntax, methodology and good practices recommended to code in nbz.
 
 = Browser setup =
 It is mandatory to setup our web browser with the browser engine and the user agent we want to use. Here you can find all supported browsers and user-agents:
