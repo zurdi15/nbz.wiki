@@ -22,4 +22,4 @@ $> ./nbz_launcher.sh -s scripts/my_script.nbz
 
 == Scripting on nbz ==
 Scripting on nbz language is huge simple. You can find the full documentation here:
-https://github.com/zurdi15/nbz_v1.0/wiki/1.-NBZ-Coding-guideline
+https://github.com/zurdi15/nbz_1/wiki/1.-NBZ-Coding-guideline
