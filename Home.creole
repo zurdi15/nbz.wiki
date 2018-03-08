@@ -22,5 +22,5 @@ $> ./nbz_launcher.sh -s scripts/my_script.nbz
 * Scripts must have .nbz extension.
 
 == Scripting on nbz ==
-Scripting on nbz language is huge simple. You can find the full documentation here:
-[[NBZ Documentation|https://github.com/zurdi15/nbz_1/wiki/1.-NBZ-Coding-guideline]]
+Scripting on nbz language is huge simple. It is a function based languaje.
+You can find the full documentation here: [[NBZ Documentation|https://github.com/zurdi15/nbz_1/wiki/1.-NBZ-Coding-guideline]]
