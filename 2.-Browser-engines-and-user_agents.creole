@@ -1,6 +1,6 @@
 === Browser engines ===
-* Chrome -> 'chrome'
-* Firefox -> 'firefox'
+* 'chrome'
+* 'firefox'
 
 === User-agents ===
 * **Chrome**
