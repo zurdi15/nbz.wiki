@@ -1,8 +1,8 @@
 = Welcome to the NBZ wiki! =
 
-This project was launched to provide a framework to automate web browsers to scrap or test any web page, based on [[selenium webdriver|https://github.com/SeleniumHQ/selenium]].
+This project was launched to provide a framework to automate web browsers to scrap or test any web page, based on [[selenium webdriver|https://github.com/SeleniumHQ/selenium]]. This provides the user a higher level layer and a simpler way to create web testing scripts.
 
-NBZ is configured with small scripts, coded with it self-language also named nbz.
+NBZ is configured with small scripts, coded with it self-language also named nbz. The NBZ engine parse the nbz-script and execute its code.
 
 == Launching the NBZ ==
 * The launcher is the **nbz_launcher.sh** file 
