@@ -123,29 +123,29 @@ What is xpath?: **TODO url to xpath explanation**
 === Function index: ===
 * Basic functions
 
-[[browser|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]**
+[[browser|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]**
             
-[[get_url|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_url-parameter1string]]
+[[get_url|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--get_url-parameter1string]]
                
-[[fill|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--fill-parameter1string-parameter2integer--string--special-key--parameternstring--integer--special-key]]
+[[fill|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--fill-parameter1string-parameter2integer--string--special-key--parameternstring--integer--special-key]]
 
-[[clear|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--clear-parameter1string]]                
+[[clear|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--clear-parameter1string]]                
 
-[[click|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--click-parameter1string]]
+[[click|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--click-parameter1string]]
 
-[[select|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--select-parameter1string-parameter2string]]
+[[select|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--select-parameter1string-parameter2string]]
 
-[[wait|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--wait-parameter1integer]]          
+[[wait|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--wait-parameter1integer]]          
 
-[[back|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--back-]]               
+[[back|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--back-]]               
 
-[[forward|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--forward-]]              
+[[forward|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--forward-]]              
 
-[[refresh|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--refresh-]]            
+[[refresh|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--refresh-]]            
 
-[[get_text|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--get_text-parameter1string]]            
+[[get_text|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--get_text-parameter1string]]            
 
-[[current_url|https://github.com/zurdi15/navigation_bot/wiki/1.-NBZ-Coding-guideline#--current_url-]]          
+[[current_url|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--current_url-]]          
 
 
 * Sniffering functions
