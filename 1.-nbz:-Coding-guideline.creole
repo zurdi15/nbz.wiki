@@ -9,8 +9,8 @@ It is mandatory to setup our web browser with the browser engine and the user ag
 {{{
 # Setting up the browser
 
-engine = 'chrome'
-user_agent = 'Firefox on Windows'
+engine = 'chrome';
+user_agent = 'Firefox on Windows';
 
 browser(engine, user_agent);
 }}}
