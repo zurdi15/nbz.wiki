@@ -123,7 +123,7 @@ What is xpath?: **TODO url to xpath explanation**
 === Function index: ===
 * Basic functions
 
-[[browser|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--browser-parameter1string-parameter2string]]**
+[[browser|https://github.com/zurdi15/NBZ-1/wiki/1.-nbz:-Coding-guideline#--browser-parameter1string-parameter2string]]**
             
 [[get_url|https://github.com/zurdi15/NBZ-1/wiki/1.-NBZ-Coding-guideline#--get_url-parameter1string]]
                
