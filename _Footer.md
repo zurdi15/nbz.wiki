@@ -4,6 +4,6 @@ TODO:
     1. add
     2. remove
  - string.replace() function
- - relanzamiento:
-    1. configurar reintentos
-    2. configurar cada X tiempo
+ - relanunch:
+    1. max number of url recall
+    2. X time to wait between url calls
