@@ -1,6 +1,7 @@
 === Browser engines ===
 * PhantomJS
-To set PhantomJS functional, you must install it from [[phantomjs.org|phantomjs.org]], instead from your distro repositories. 
+
+To set PhantomJS functional, you must install it from [[phantomjs.org|https://www.phantomjs.org]], instead from your distro repositories. 
 {{{
 browser();
 }}}
