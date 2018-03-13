@@ -1,6 +1,16 @@
 === Browser engines ===
-* 'chrome'
-* 'firefox'
+* PhantomJS
+{{{
+browser();
+}}}
+* Chrome
+{{{
+browser('chrome');
+}}}
+* Firefox
+{{{
+browser('firefox');
+}}}
 
 === User-agents ===
 * **Chrome**
