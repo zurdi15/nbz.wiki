@@ -16,7 +16,7 @@ browser('firefox');
 
 === User-agents ===
 
-NOTE: PhantomJS does not allow user-agents.
+**NOTE: PhantomJS does not allow user-agents.**
 * **Chrome**
 
 'Chrome on Android Mobile' 
