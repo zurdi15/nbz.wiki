@@ -16,7 +16,7 @@ NBZ is configured with small scripts, coded with it self-language named nbz aswe
 ** **-d**:   enable debug mode; it is disabled by default
 
 {{{
-$> ./nbz_launcher.sh -s scripts/my_script.nbz
+$> ./nbz_launcher.sh -s /path/to/my_script.nbz
 }}}
 
 * Scripts must have .nbz extension.
