@@ -1,22 +1,14 @@
 === Browser engines ===
-* PhantomJS
-
-To set PhantomJS functional, you must install it from [[phantomjs.org|http://phantomjs.org]], instead from your distro repositories. 
-{{{
-browser();
-}}}
 * Chrome
 {{{
-browser('chrome');
+browser('chrome', [user_agent]);
 }}}
 * Firefox
 {{{
-browser('firefox');
+browser('firefox', [user_agent]);
 }}}
 
 === User-agents ===
-
-**NOTE: PhantomJS does not allow user-agents.**
 * **Chrome**
 
 'Chrome on Android Mobile' 
