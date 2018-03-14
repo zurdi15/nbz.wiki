@@ -27,6 +27,7 @@ All sentences must end with semicolon " ; ".
 ** Float
 ** String (with single quotes)
 ** Boolean
+** List
 ** File
 ** WebElement
 
@@ -49,6 +50,13 @@ boolean_var_true = true;
 boolean_var_false = false;
 boolean_var_1 = 2 > 1;
 boolean_var_2 = int_var == int_var_2;
+
+list = [1, 2, 3, 'foo', 'bar', True];
+print(list); # -> [1, 2, 3, 'foo', 'bar', True]
+list = [];
+append(list, 4);
+append(list, 'test');
+print(list); # -> [4, 'test']
 
 url_list = open('navigation_bot/test/url_list.txt', 'r');
 
@@ -216,6 +224,9 @@ What is xpath?: **TODO url to xpath explanation**
 
 [[find|https://github.com/zurdi15/NBZ-1/wiki/1.-nbz:-Coding-guideline#--find-parameter1string-parameter2string]]
 
+[[append|https://github.com/zurdi15/NBZ-1/wiki/1.-nbz:-Coding-guideline#--append-parameter1list-parameter2data]]
+
+[[remove|https://github.com/zurdi15/NBZ-1/wiki/1.-nbz:-Coding-guideline#--remove-parameter1list-parameter2data]]
 
 === Basic functions ===
 
