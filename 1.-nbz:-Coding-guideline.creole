@@ -764,13 +764,49 @@ This function returns the position where the substring is found. If don't exists
 {{{
 # Find function
 
-a = 'naviagtion bot'
+a = 'navigation bot'
 
-f = find(a, 'naviagtion '); # -> 0
+f = find(a, 'navigation '); # -> 0
 
 f = find(a, 'bot'); # -> 11
 
 f = find(a, 'foobar'); # -> -1
+}}}
+
+==== - append (parameter1(list), parameter2(data)) ====
+This function add data at the end of the list.
+# parameter 1 -> list to you want to add data
+# parameter 2 -> data you want to add
+
+{{{
+# Append function
+
+list = [];
+
+append(list, 1);
+
+append(list, 2);
+
+print(list); # -> [1, 2]
+}}}
+
+==== - remove (parameter1(list), parameter2(data)) ====
+This function remove data from a list. If list contains duplicated data, like [1, 2, 1], this function will remove the first found element, in this case the first '1'.
+# parameter 1 -> list from you want to remove data
+# parameter 2 -> data you want to remove
+
+{{{
+# Remove function
+
+list = [1, 2, 3, 1]
+
+remove(list, 2)
+
+print(list); # -> [1, 3, 1]
+
+remove(list, 1)
+
+print(list); # -> [3, 1]
 }}}
 
 == Flow control sentences ==
