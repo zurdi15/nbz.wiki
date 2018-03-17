@@ -11,7 +11,7 @@ NBZ is configured with small scripts, coded with it self-language named nbz aswe
 * It has few options:
 ** **-h**:   show the help
 ** **-s**:   set the .nbz script
-** **-x**:   enable screen emulation (server)
+** **-x**:   enable screen emulation (server) / hides browser screen (desktop)
 ** **-m**:   set the compilation/execution mode; cx is set by default
 *** **c**:   compile only
 *** **x**:   execute only
