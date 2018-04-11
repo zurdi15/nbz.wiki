@@ -510,12 +510,13 @@ file = open('navigation_bot/test/url_list.txt', 'w');
 write(file, 'github' + '\n' + 'zurdi15');
 }}}
 
-==== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), [parameter4(string)]) ====
+==== - write_table_as_csv (parameter1(webelement), parameter2(file), parameter3(string), parameter4(string), parameter5(string)) ====
 This function allows the user to write a table from a web into a csv format. Additionally, you can add some columns to the left of the table.
 # parameter 1 -> table (web element)
 # parameter 2 -> file (.csv where you will write)
 # parameter 3 -> csv delimiter
-# parameter 4 -> columns to add [optional]
+# parameter 4 -> columns to add at left
+# parameter 5 -> columns to add at right
 
 {{{
 # Write table as csv function
@@ -524,7 +525,7 @@ file= open('navigation_bot/test/url_list.txt', 'w');
 
 table = get_element('table_xpath');
 
-write_table_as_csv(table, file, '|', 'col1|col2|');
+write_table_as_csv(table, file, '|', 'col1|col2|', '|col7|col8');
 }}}
 
 ==== - close (parameter1(file)) ====
