@@ -9,7 +9,8 @@ browser('firefox', [user_agent]);
 }}}
 
 === User-agents ===
-User can define his own user-agent directly in the browser() call or use one of the following default user-agents.
+
+User can define his own user-agent directly in the browser() call or use one of the following default user-agents:
 * **Chrome**
 
 'Chrome on Android Mobile' 
