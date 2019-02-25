@@ -57,6 +57,8 @@
     - <details>
         <summary>Built-in functions</summary>
 
+        - [User functions](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#user-functions)
+
         - <details>
             <summary>Basic functions</summary>
 
