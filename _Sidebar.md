@@ -36,6 +36,25 @@
         - [While](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#while-loop)
 
     - <details>
+        <summary>Data types functions</summary>
+
+        - [int](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#int)                  
+
+        - [float](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#float)                
+
+        - [str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--str-parameter1integer--float)                  
+
+        - [sub_str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--sub_str-parameter1string-parameter2integer-parameter3integer)              
+
+        - [len](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--len-parameter1string)                  
+
+        - [find](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--find-parameter1string-parameter2string)
+
+        - [append](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--append-parameter1list-parameter2data)
+
+        - [remove](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--remove-parameter1list-parameter2data)
+
+    - <details>
         <summary>Built-in functions</summary>
 
         - <details>
@@ -120,26 +139,6 @@
             - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_element_html-parameter1string)     
 
             - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--screenshot-parameter1string-parameter2string)           
-
-
-        - <details>
-            <summary>Data types functions</summary>
-
-            - [int](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--int-parameter1float--string)                  
-
-            - [float](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--float-parameter1integer--string)                
-
-            - [str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--str-parameter1integer--float)                  
-
-            - [sub_str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--sub_str-parameter1string-parameter2integer-parameter3integer)              
-
-            - [len](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--len-parameter1string)                  
-
-            - [find](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--find-parameter1string-parameter2string)
-
-            - [append](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--append-parameter1list-parameter2data)
-
-            - [remove](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--remove-parameter1list-parameter2data)
 
 </details>
 
