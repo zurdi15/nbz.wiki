@@ -4,7 +4,10 @@ NBZ is configured with nbz scripts.
 
 > <b>IMPORTANT</b>: Whenever you want to test into your own browser how a web page behaves to code your script, you must do it into incognito mode. Each script session is executed as if it were incognito mode, a totally new instance of the browser, cache, cookies, local storage and session storage.
 
+<br>
 <h2> Launching the NBZ </h2>
+
+***
 
 - The launcher is the <b>nbz.sh</b> file 
 
@@ -24,7 +27,10 @@ NBZ is configured with nbz scripts.
 
         $> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
         
-
+<br>
 <h2> Scripting on nbz </h2>
+
+***
+
 Scripting on nbz language is huge simple. It is a function based languaje.
 You can find the full documentation [[here|https://github.com/zurdi15/NBZ/wiki/1.-NBZ:-Coding-guideline]].
