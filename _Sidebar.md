@@ -22,18 +22,18 @@
 
         - [Arithmetic](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#arithmetic)
 
-        - [Logical]()
+        - [Logical](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#logical)
 
-        - [Boolean]()
+        - [Boolean](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#boolean)
 
     - <details>
         <summary>Flow control structures</summary>
 
-        - [If]()
+        - [If](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#if-statement)
 
-        - [For]()
+        - [For](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#for-loop)
 
-        - [While]()
+        - [While](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#while-loop)
 
     - <details>
         <summary>Built-in functions</summary>
