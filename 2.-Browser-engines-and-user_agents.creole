@@ -24,6 +24,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 }}}
 
 
+
+----
+
+
 * **Chrome**
 
 'Chrome on Android Mobile' 
@@ -39,6 +43,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Chrome on iPhone'
 
 'Chrome on iPad' 
+
+
+
+----
 
 
 * **Firefox**
@@ -58,6 +66,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Firefox on iPad'                
 
 
+
+----
+
+
 * **Internet Explorer**
 
 'Internet Explorer 11'   
@@ -73,6 +85,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Internet Explorer 6'  
 
 
+
+----
+
+
 * **Edge**
 
 'Edge 12'       
@@ -86,11 +102,19 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Edge - XBox'     
 
 
+
+----
+
+
 * **Opera**
 
 'Opera on Mac'       
 
 'Opera on Windows'      
+
+
+
+----
 
 
 * **Safari**
@@ -102,6 +126,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Safari on iPad'             
 
 'Safari on iPhone'
+
+
+
+----
 
 
 * **Spiders/Bots**
@@ -117,6 +145,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Slurp! (Yahoo spider)'   
 
 
+
+----
+
+
 * **Android**
 
 'Nexus 7 (Tablet)'          
@@ -130,6 +162,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Android (2.3)'  
 
 
+
+----
+
+
 * **iOS**
 
 'iPad'          
@@ -137,6 +173,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'iPhone'           
 
 'iPod'             
+
+
+
+----
 
 
 * **Windows phone**
@@ -148,6 +188,10 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 'Windows Phone 8'   
 
 
+
+----
+
+
 * **Blackberry**
 
 'BlackBerry - BB10'        
@@ -156,7 +200,11 @@ browser('chrome', 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (
 
 'BlackBerry - 9900'   
 
-    
+
+
+----
+
+
 * **Others**
 
 'MeeGo - Nokia N9'   
