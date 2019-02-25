@@ -1,0 +1,1 @@
+- [[Browser setup||https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#-browser-setup-]]
