@@ -62,85 +62,85 @@
         - <details>
             <summary>Basic functions</summary>
 
-            - [browser](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--browser-parameter1string-parameter2string)
+            - [browser](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#browser-parameter1string-parameter2string)
                 
-            - [get_url](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_url-parameter1string)
+            - [get_url](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_url-parameter1string)
                         
-            - [fill](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--fill-parameter1string-parameter2integer--string--special-key--parameternstring--integer--special-key)
+            - [fill](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--fill-parameter1string-parameter2integer--string--special-key--parameternstring--integer--special-key)
 
-            - [clear](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--clear-parameter1string)                
+            - [clear](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--clear-parameter1string)                
 
-            - [click](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--click-parameter1string)
+            - [click](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--click-parameter1string)
 
-            - [select](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--select-parameter1string-parameter2string)
+            - [select](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--select-parameter1string-parameter2string)
 
-            - [wait](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--wait-parameter1integer)          
+            - [wait](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--wait-parameter1integer)          
 
-            - [back](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--back-)               
+            - [back](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--back-)               
 
-            - [forward](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--forward-)              
+            - [forward](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--forward-)              
 
-            - [refresh](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--refresh-)            
+            - [refresh](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--refresh-)            
 
-            - [get_text](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_text-parameter1string)            
+            - [get_text](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_text-parameter1string)            
 
-            - [current_url](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--current_url-)          
+            - [current_url](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--current_url-)          
 
 
         - <details>
             <summary>Sniffering functions</summary>
 
-            - [check_net](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--check_net-parameter1string-parameter2string--parameternstring)       
+            - [check_net](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--check_net-parameter1string-parameter2string--parameternstring)       
 
-            - [export_net_report](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--export_net_report-parameter1string)
+            - [export_net_report](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--export_net_report-parameter1string)
 
-            - [reset_har](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--reset_har-)
+            - [reset_har](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--reset_har-)
 
 
         - <details>
             <summary>Advanced functions</summary>
 
-            - [print](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--print-parameter1string)
+            - [print](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--print-parameter1string)
 
-            - [random](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--random-parameter1integer-parameter2integer)               
+            - [random](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--random-parameter1integer-parameter2integer)               
 
-            - [get_timestamp](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_timestamp-parameter1string)        
+            - [get_timestamp](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_timestamp-parameter1string)        
 
-            - [timestamp_diff](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--timestamp_diff-parameter1string-parameter2string)       
+            - [timestamp_diff](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--timestamp_diff-parameter1string-parameter2string)       
 
-            - [open](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--open-parameter1string-parameter2string)                 
+            - [open](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--open-parameter1string-parameter2string)                 
 
-            - [write](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--write-parameter1file-parameter2string)                
+            - [write](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--write-parameter1file-parameter2string)                
 
-            - [write_table_as_csv](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--write_table_as_csv-parameter1webelement-parameter2file-parameter3string-parameter4string)   
+            - [write_table_as_csv](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--write_table_as_csv-parameter1webelement-parameter2file-parameter3string-parameter4string)   
 
-            - [close](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--close-parameter1file)                
+            - [close](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--close-parameter1file)                
 
-            - [get_local_storage](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_local_storage-parameter1string)    
+            - [get_local_storage](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_local_storage-parameter1string)    
 
-            - [set_local_storage](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--set_local_storage-parameter1string-parameter2string--integer)    
+            - [set_local_storage](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--set_local_storage-parameter1string-parameter2string--integer)    
 
-            - [get_cookie](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_cookie-parameter1string)           
+            - [get_cookie](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_cookie-parameter1string)           
 
-            - [set_cookie](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--set_cookie-parameter1string-parameter2string--integer)           
+            - [set_cookie](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--set_cookie-parameter1string-parameter2string--integer)           
 
-            - [get_element](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_element-parameter1string)          
+            - [get_element](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_element-parameter1string)          
 
-            - [children_num](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--children_num-parameter1webelement)         
+            - [children_num](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--children_num-parameter1webelement)         
 
-            - [page_load_time](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--page_load_time-)       
+            - [page_load_time](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--page_load_time-)       
 
-            - [scroll_to_bottom](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--scroll_to_bottom-)     
+            - [scroll_to_bottom](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--scroll_to_bottom-)     
 
-            - [scroll_to_top](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--scroll_to_top-)        
+            - [scroll_to_top](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--scroll_to_top-)        
 
-            - [execute_js](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--execute_js-parameter1string)                   
+            - [execute_js](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--execute_js-parameter1string)                   
 
-            - [get_html](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_html-parameter1string-parameter2string)             
+            - [get_html](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_html-parameter1string-parameter2string)             
 
-            - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--get_element_html-parameter1string)     
+            - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--get_element_html-parameter1string)     
 
-            - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--screenshot-parameter1string-parameter2string)           
+            - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.--Coding-guideline#--screenshot-parameter1string-parameter2string)           
 
 </details>
 
