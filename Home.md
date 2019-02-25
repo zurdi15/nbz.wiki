@@ -20,9 +20,9 @@ NBZ is configured with nbz scripts.
 
 
 
-    $> ./nbz.sh -s /path/to/my_script.nbz
+        $> ./nbz.sh -s /path/to/my_script.nbz
 
-    $> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
+        $> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
         
 
 <h2> Scripting on nbz </h2>
