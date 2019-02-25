@@ -7,10 +7,16 @@ browser('chrome', [user_agent]);
 {{{
 browser('firefox', [user_agent]);
 }}}
+* PhantomJS
+{{{
+browser('phantomjs', [user_agent]);
+}}}
+
+**NOTE: For now, only google chrome is supported in macOS
 
 === User-agents ===
 
-User can define his own user-agent directly in the browser() call or use one of the following default user-agents. "default" user-agent will not set a custom user-agent:
+User-agent can be defined directly in the browser() call or use one of the following pre-configured user-agents. To use the browser with default user agent, use 'default'.
 {{{
 browser('chrome', 'default');
 browser('chrome', 'Chrome on Android Tablet');
