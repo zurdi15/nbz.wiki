@@ -38,9 +38,9 @@
     - <details>
         <summary>Data types functions</summary>
 
-        - [int](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#int)                  
+        - [int](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#int-parameter1float--string)                  
 
-        - [float](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#float)                
+        - [float](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#float-parameter1integer--string)                
 
         - [str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--str-parameter1integer--float)                  
 
