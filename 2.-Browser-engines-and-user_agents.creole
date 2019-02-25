@@ -14,10 +14,6 @@ browser('phantomjs', [user_agent]);
 
 **NOTE: For now, only google chrome is supported in macOS
 
-
-----
-
-
 === User-agents ===
 
 User-agent can be defined directly in the browser() call, or use one of the following pre-configured user-agents. To use the browser with default user agent, use 'default'.
