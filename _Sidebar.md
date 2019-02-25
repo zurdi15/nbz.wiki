@@ -15,7 +15,7 @@
 
         - [Boolean]()
 
-    - [Control structures]()
+    - [Flow control structures]()
 
         - [If]()
 
