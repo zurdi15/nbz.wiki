@@ -36,29 +36,19 @@ All sentences must end with semicolon " ; ".
 # Declaring variables
 
 int_var = 15;
-int_var_2 = 5 + 10;
-int_var_3 = int_var + 2;
 
 float_var = 15.1;
-float_var_2 = 10.2;
-float_var_3 = float_var + int_var;
 
 string_var = 'foo';
-string_var_2 = string_var + 'bar';
 
 boolean_var_true = true;
-boolean_var_false = false;
-boolean_var_1 = 2 > 1;
-boolean_var_2 = int_var == int_var_2;
 
-list = [1, 2, 3, 'foo', 'bar', True];
-print(list); # -> [1, 2, 3, 'foo', 'bar', True]
 list = [];
+list = [1, 2, 3, 'foo', 'bar', True];
 append(list, 4);
 append(list, 'test');
-print(list); # -> [4, 'test']
 
-url_list = open('navigation_bot/test/url_list.txt', 'r');
+file = open('test.txt', 'r');
 
 table = get_element('table_xpath');
 }}}
