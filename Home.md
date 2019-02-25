@@ -1,4 +1,4 @@
-= Welcome to the NBZ wiki! =
+<h1> Welcome to the NBZ wiki! </h1>
 
 The NBZ was launched to provide a framework to automate web browsers to scrap or test any web page, based on [[selenium webdriver|https://github.com/SeleniumHQ/selenium]]. This provides the user a higher level layer and a simpler way to create web testing scripts. Also, [[browsermob-proxy|https://github.com/AutomatedTester/browsermob-proxy-py]] is implemented as proxy into NBZ to capture http requests.
 
