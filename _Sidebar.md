@@ -42,17 +42,17 @@
 
         - [float](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#float-parameter1integer--string)                
 
-        - [str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--str-parameter1integer--float)                  
+        - [str](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#str-parameter1integer--float)                  
 
-        - [sub_str](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--sub_str-parameter1string-parameter2integer-parameter3integer)              
+        - [sub_str](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#sub_str-parameter1string-parameter2integer-parameter3integer)              
 
-        - [len](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--len-parameter1string)                  
+        - [len](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#len-parameter1string)                  
 
-        - [find](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--find-parameter1string-parameter2string)
+        - [find](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#find-parameter1string-parameter2string-)
 
-        - [append](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--append-parameter1list-parameter2data)
+        - [append](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#append-parameter1list-parameter2data)
 
-        - [remove](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--remove-parameter1list-parameter2data)
+        - [remove](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#remove-parameter1list-parameter2data)
 
     - <details>
         <summary>Built-in functions</summary>
