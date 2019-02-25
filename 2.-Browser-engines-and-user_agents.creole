@@ -16,7 +16,7 @@ browser('phantomjs', [user_agent]);
 
 === User-agents ===
 
-User-agent can be defined directly in the browser() call or use one of the following pre-configured user-agents. To use the browser with default user agent, use 'default'.
+User-agent can be defined directly in the browser() call, or use one of the following pre-configured user-agents. To use the browser with default user agent, use 'default'.
 {{{
 browser('chrome', 'default');
 browser('chrome', 'Chrome on Android Tablet');
