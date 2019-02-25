@@ -1,13 +1,24 @@
-[Home](https://github.com/zurdi15/NBZ/wiki)
+<details>
+    <summary>Home</summary>
+
+- [Introduction](https://github.com/zurdi15/NBZ/wiki)
 - [Launching the NBZ](https://github.com/zurdi15/NBZ/wiki#-launching-the-nbz-)
 
-[Coding guideline](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline)
+</details>
+
+<details>
+    <summary>Coding guideline</summary>
 
 - [Browser setup](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#-browser-setup-)
-- [Languaje Features](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#language-features)
+
+- <details>
+    <summary>Languaje Features</summary>
+
     - [Semi-colon](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#semi-colon)
     - [Data types](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#data-types)
-    - [Expressions operators](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#expressions-operators)
+
+    - <details>
+        <summary>Expression operators</summary>
 
         - [Arithmetic]()
 
@@ -15,7 +26,8 @@
 
         - [Boolean]()
 
-    - [Flow control structures]()
+    - <details>
+        <summary>Flow control structures</summary>
 
         - [If]()
 
@@ -23,9 +35,11 @@
 
         - [While]()
 
-    - [Built-in functions](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#functions)
+    - <details>
+        <summary>Built-in functions</summary>
 
-        - [Basic functions]()
+        - <details>
+            <summary>Basic functions</summary>
 
             - [browser](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--browser-parameter1string-parameter2string)
                 
@@ -52,7 +66,8 @@
             - [current_url](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--current_url-)          
 
 
-        - [Sniffering functions]()
+        - <details>
+            <summary>Sniffering functions</summary>
 
             - [check_net](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--check_net-parameter1string-parameter2string--parameternstring)       
 
@@ -61,7 +76,8 @@
             - [reset_har](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--reset_har-)
 
 
-        - [Advanced functions]()
+        - <details>
+            <summary>Advanced functions</summary>
 
             - [print](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--print-parameter1string)
 
@@ -106,7 +122,8 @@
             - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--screenshot-parameter1string-parameter2string)           
 
 
-        - [Data types functions]()
+        - <details>
+            <summary>Data types functions</summary>
 
             - [int](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--int-parameter1float--string)                  
 
@@ -123,6 +140,11 @@
             - [append](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--append-parameter1list-parameter2data)
 
             - [remove](https://github.com/zurdi15/NBZ/wiki/1.-nbz:-Coding-guideline#--remove-parameter1list-parameter2data)
+
+</details>
+
+</details>
+
 
 [Browser engines and user agents](https://github.com/zurdi15/NBZ/wiki/2.-Browser-engines-and-user_agents)
 
