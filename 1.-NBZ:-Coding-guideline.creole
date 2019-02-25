@@ -56,36 +56,24 @@ table = get_element('table_xpath');
 * Expressions operators:
 Precedence is not implemented. Use parentheses to feature it.
 ** Arithmetic:
-*** +    -> add / concatenate
+*** +     -> add / concatenate
 *** -     -> substract
 *** *     -> multiply
 *** /     -> divide
 *** - number -> negative
 ** Logical:
-*** >
-*** >=
-*** <
-*** <=
-*** ==
-*** !=
+*** >     -> greater than
+*** >=    -> greater than or equal to
+*** <     -> less than
+*** <=    -> less than or equal to
+*** ==    -> equal
+*** !=    -> not equal
 ** Boolean
 *** not
 *** and
 *** or
 
-
-{{{
-# Autoconvert integer to string when concatenate both types
-
-num1 = 10;
-num2 = 5;
-result = num1 + num2          # result = 15
-
-string1 = '10 ';
-strnig2 = 'times';
-concat = string1 + string2;   # concat = 10 times
-concat = num1 + string2;      # concat = 10 times
-}}}
+**NOTE: Integer will be converted to string when concatenate both types.
 
 == Functions ==
 
