@@ -128,19 +128,19 @@
 
             - [children_num](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#children_num-parameter1webelement)         
 
-            - [page_load_time](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#page_load_time-)       
+            - [page_load_time](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#page_load_time--)       
 
-            - [scroll_to_bottom](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#scroll_to_bottom-)     
+            - [scroll_to_bottom](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#scroll_to_bottom--)     
 
-            - [scroll_to_top](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#scroll_to_top-)        
+            - [scroll_to_top](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#scroll_to_top--)        
 
-            - [execute_js](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#execute_js-parameter1string)                   
+            - [execute_js](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#execute_js-parameter1string-)                   
 
-            - [get_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_html-parameter1string-parameter2string)             
+            - [get_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_html-parameter1string-parameter2string-)             
 
-            - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_element_html-parameter1string)     
+            - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_element_html-parameter1string-)     
 
-            - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#screenshot-parameter1string-parameter2string)           
+            - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#screenshot-parameter1string-parameter2string-)           
 
 </details>
 
