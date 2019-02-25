@@ -2,10 +2,12 @@ The NBZ was launched to provide a framework to automate web browsers to scrap or
 
 NBZ is configured with nbz scripts.
 
-<b>IMPORTANT</b>: Whenever you want to test into your own browser how a web page behaves to code your script, you must do it into incognito mode. Each script session is executed as if it were incognito mode, a totally new instance of the browser, cache, cookies, local storage and session storage.
+> <b>IMPORTANT</b>: Whenever you want to test into your own browser how a web page behaves to code your script, you must do it into incognito mode. Each script session is executed as if it were incognito mode, a totally new instance of the browser, cache, cookies, local storage and session storage.
 
 <h2> Launching the NBZ </h2>
+
 - The launcher is the <b>nbz.sh</b> file 
+
 - Options:
 
     - <b>-h</b>:    Show this help
@@ -14,11 +16,12 @@ NBZ is configured with nbz scripts.
     - <b>-x</b>:    Enable screen emulation (server) / hide browser screen (desktop)
     - <b>-d</b>:    Enable debug mode; it is disabled by default
 
-    <b>$></b> ./nbz.sh -s /path/to/my_script.nbz
-    <b>$></b> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
-
-
 - Scripts must have <b>.nbz</b> extension.
+
+$> ./nbz.sh -s /path/to/my_script.nbz`
+
+$> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
+        
 
 <h2> Scripting on nbz </h2>
 Scripting on nbz language is huge simple. It is a function based languaje.
