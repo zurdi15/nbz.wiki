@@ -1,4 +1,4 @@
-The NBZ was launched to provide a framework to automate web browsers to scrap or test any web page, based on [[selenium webdriver|https://github.com/SeleniumHQ/selenium]]. This provides the user a higher level layer and a simpler way to create web testing scripts. Also, [[browsermob-proxy|https://github.com/AutomatedTester/browsermob-proxy-py]] is implemented as proxy into NBZ to capture http requests.
+The NBZ was launched to provide a framework to automate web browsers to scrap or test any web page, based on [selenium webdriver](https://github.com/SeleniumHQ/selenium). This provides the user a higher level layer and a simpler way to create web testing scripts. Also, [browsermob-proxy](https://github.com/AutomatedTester/browsermob-proxy-py) is implemented as proxy into NBZ to capture http requests.
 
 NBZ is configured with nbz scripts.
 
@@ -30,4 +30,4 @@ NBZ is configured with nbz scripts.
 
 
 Scripting on nbz language is huge simple. It is a function based languaje.
-You can find the full documentation [[here|https://github.com/zurdi15/NBZ/wiki/1.-NBZ:-Coding-guideline]].
+You can find the full documentation [here](https://github.com/zurdi15/NBZ/wiki/1.-NBZ:-Coding-guideline).
