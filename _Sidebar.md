@@ -20,7 +20,7 @@
     - <details>
         <summary>Expression operators</summary>
 
-        - [Arithmetic]()
+        - [Arithmetic](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#arithmetic)
 
         - [Logical]()
 
