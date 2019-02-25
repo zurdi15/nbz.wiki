@@ -7,8 +7,6 @@ NBZ is configured with nbz scripts.
 <br>
 <h2> Launching the NBZ </h2>
 
-***
-
 - The launcher is the <b>nbz.sh</b> file 
 
 - Options:
@@ -30,7 +28,6 @@ NBZ is configured with nbz scripts.
 <br>
 <h2> Scripting on nbz </h2>
 
-***
 
 Scripting on nbz language is huge simple. It is a function based languaje.
 You can find the full documentation [[here|https://github.com/zurdi15/NBZ/wiki/1.-NBZ:-Coding-guideline]].
