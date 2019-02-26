@@ -140,7 +140,9 @@
 
             - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_element_html-parameter1string-)     
 
-            - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#screenshot-parameter1string-parameter2string-)           
+            - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#screenshot-parameter1string-parameter2string-)       
+
+            - [wait_for_downloads](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#wait_for_downloads--)    
 
 </details>
 
