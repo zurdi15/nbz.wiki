@@ -24,7 +24,7 @@ NBZ is configured with nbz scripts.
 
         $> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
 
-- If you wanna set some parameters to the script and use them into it, just use the -p option one or more times. Then in the .nbz script, use the get_parameter() function, with the index position of the parameter you want to load it:
+- If you wanna set some parameters to the script and use them into it, just use the -p option one or more times. Then in the .nbz script, use the get_parameter() function, with the index position of the parameter you want to load:
 
         $> ./nbz.sh -s /path/to/my_script.nbz -p "My parameter 1" -p "My parameter 2"
 
