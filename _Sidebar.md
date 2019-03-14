@@ -136,7 +136,7 @@
 
             - [execute_js](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#execute_js-parameter1string-)                   
 
-            - [get_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_html-parameter1string-parameter2string-)             
+            - [export_source_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#export_source_html-parameter1string-)             
 
             - [get_element_html](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_element_html-parameter1string-)     
 
