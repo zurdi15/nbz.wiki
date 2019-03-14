@@ -144,7 +144,7 @@
 
             - [wait_for_downloads](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#wait_for_downloads--)
     
-            - [get_environment_variable](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_environment_variable--)
+            - [get_environment_variable](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_environment_variable-parameter1string-)
 
 
 </details>
