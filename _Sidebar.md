@@ -142,7 +142,10 @@
 
             - [screenshot](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#screenshot-parameter1string-parameter2string-)       
 
-            - [wait_for_downloads](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#wait_for_downloads--)    
+            - [wait_for_downloads](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#wait_for_downloads--)
+    
+            - [get_environment_variable](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_environment_variable--)
+
 
 </details>
 
