@@ -14,17 +14,28 @@ NBZ is configured with nbz scripts.
     - <b>-h</b>:    Show this help
     - <b>-v</b>:    Show the current version
     - <b>-s</b>:    Set the .nbz script
+    - <b>-p</b>:    Set the script parameters (can be used multiple times)
     - <b>-x</b>:    Enable screen emulation (server) / hide browser screen (desktop)
     - <b>-d</b>:    Enable debug mode; it is disabled by default
 
 - Scripts must have <b>.nbz</b> extension.
 
-
-
         $> ./nbz.sh -s /path/to/my_script.nbz
 
         $> ./nbz.sh -xs /path/to/my_script.nbz (-x is necesary to run it on server without graphic interface, or hide the browser window if it has graphic interface)
-        
+
+- If you wanna set some parameters to the script and use them into it, just use the -p option one or more times. Then in the .nbz script, use the get_parameter() function, with the index position of the parameter you want to load it:
+
+        $> ./nbz.sh -s /path/to/my_script.nbz -p "My parameter 1" -p "My parameter 2"
+
+        # My awesome nbz script, with script parameters
+
+        p0 = get_parameter(0);
+        p1 = get_parameter(1);
+
+        # -> p0 = "My parameter 0"
+        # -> p1 = "My parameter 1"
+
 <br>
 <h2> Scripting on nbz </h2>
 
