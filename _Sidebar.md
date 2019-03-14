@@ -146,6 +146,10 @@
     
             - [get_environment_variable](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_environment_variable-parameter1string-)
 
+            - [get_parameter](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline#get_parameter-parameter1integer-)
+
+
+
 
 </details>
 
