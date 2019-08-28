@@ -41,4 +41,4 @@ NBZ is configured with nbz scripts.
 
 
 Scripting on nbz language is huge simple. It is a function based languaje.
-You can find the full documentation [here](https://github.com/zurdi15/NBZ/wiki/1.-NBZ:-Coding-guideline).
+You can find the full documentation [here](https://github.com/zurdi15/NBZ/wiki/1.-Coding-guideline).
