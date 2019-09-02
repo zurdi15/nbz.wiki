@@ -16,7 +16,10 @@ NBZ is configured with nbz scripts.
     - <b>-s</b>:    Set the .nbz script
     - <b>-p</b>:    Set the script parameters (can be used multiple times)
     - <b>-x</b>:    Enable screen emulation (server) / hide browser screen (desktop)
+    - <b>-r</b>:    Set custom resolution for screen emulation
+    - <b>-P</b>:    Enable proxy
     - <b>-d</b>:    Enable debug mode; it is disabled by default
+
 
 - Scripts must have <b>.nbz</b> extension.
 
